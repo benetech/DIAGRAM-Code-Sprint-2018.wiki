@@ -26,11 +26,11 @@
 # Attendees
 | Name | Company / Affiliation | Role | 
 | ----- | -------------------- | ---- |   
-| Charles LaPierre | Benetech | Organizer / Developer | 
-| Sue-Ann Ma| Benetech | Organizer |
 | Amaya Webster | Benetech | Organizer |
 | Anh Bui | Benetech | DIAGRAM PI / Organizer |
+| Charles LaPierre | Benetech | Organizer / Developer | 
 | Deanna McCusker | Benetech | UI / UX Designer |
+| Sue-Ann Ma| Benetech | Organizer |
 | Rebecca Luttmer | American Printing House f/t Blind | Developer |
 | Irfan Ali | Educational Testing Service | Developer |
 | Jesse Beach | Facebook | Developer |
