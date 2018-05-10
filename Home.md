@@ -31,7 +31,6 @@
 | Amaya Webster | Benetech | Organizer |
 | Anh Bui | Benetech | DIAGRAM PI / Organizer |
 | Deanna McCusker | Benetech | UI / UX Designer |
-
 | Rebecca Luttmer | American Printing House f/t Blind | Developer |
 | Irfan Ali | Educational Testing Service | Developer |
 | Jesse Beach | Facebook | Developer |
