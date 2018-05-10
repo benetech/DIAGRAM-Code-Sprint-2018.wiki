@@ -31,31 +31,33 @@
 | Amaya Webster | Benetech | Organizer |
 | Anh Bui | Benetech | DIAGRAM PI / Organizer |
 | Deanna McCusker | Benetech | UI / UX Designer |
-| Mateus Teixeira | W. W. Norton & Company | Publisher | 
-| Neil Soiffer | Talking Cat Software | Developer |
-| Thaddeus Cambron | Penn State World Campus | Developer |
-| Sina Bahram | Prime Access Consulting, Inc. | Developer |
-| Alexa Siu | Stanford University | Student |
-| Kartik Sawhney | Microsoft | Developer |
-| Evan Yamanishi | W. W. Norton & Company | Developer |
-| Wayne Dick | Self | Retired Educator / Developer |
-| Arno Gourdol | Self | Developer |
-| Amanda Lannan | University of Central Florida | Student |
-| Shirli | Self | Educator |
-| Travis Snyder | SFUSD | Educator / Domain Expert |
-| Dianne Millner | Self | Parent |
-| Ann Gulley | Auburn University at Montgomery - The Logan Project | Domain Expert |
+
+| Rebecca Luttmer | American Printing House f/t Blind | Developer |
+| Irfan Ali | Educational Testing Service | Developer |
 | Jesse Beach | Facebook | Developer |
-| Marina Vaserman | Open Mind School | Educator |
-| Michael Kauzmann | PhET Interactive Simulations | Developer |
-| Kesavan Kushalnagar | RIT | Developer |
-| Darren Guinness | University of Colorado Boulder | Developer |
 | Doug Schepers | Fizz Studio | Developer |
 | Derek Riemer | Freelance (Starting with Google in July) | Developer |
-| Rebecca Luttmer | American Printing House f/t Blind | Developer |
 | Bruce Walker | Georgia Tech | Educator / Developer |
-| Volker Sorge | Progressive Accessibility Solutions | Educator /  Developer |
-| Guy Barker | Microsoft | Developer |
 | Bryan Garaventa | Level Access, Inc. | Developer |
+| Kartik Sawhney | Microsoft | Developer |
+| Guy Barker | Microsoft | Developer |
+| Marina Vaserman | Open Mind School | Educator |
+| Thaddeus Cambron | Penn State World Campus | Developer |
+| Michael Kauzmann | PhET Interactive Simulations | Developer |
+| Sina Bahram | Prime Access Consulting, Inc. | Developer |
+| Volker Sorge | Progressive Accessibility Solutions | Educator /  Developer |
+| Kesavan Kushalnagar | RIT | Developer |
+| Wayne Dick | Self | Retired Educator / Developer |
+| Arno Gourdol | Self | Developer |
+| Shirli | Self | Educator |
+| Dianne Millner | Self | Parent |
+| Travis Snyder | SFUSD | Educator / Domain Expert |
+| Alexa Siu | Stanford University | Student |
+| Ann Gulley | University of Auburn at Montgomery - The Logan Project | Domain Expert |
+| Amanda Lannan | University of Central Florida | Student |
 | Annika Muehlbradt | University of Colorado Boulder | Student |
-| Irfan Ali | Educational Testing Service | Developer |
+| Darren Guinness | University of Colorado Boulder | Developer |
+| Neil Soiffer | Talking Cat Software | Developer |
+| Evan Yamanishi | W. W. Norton & Company | Developer |
+| Mateus Teixeira | W. W. Norton & Company | Publisher | 
+
