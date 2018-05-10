@@ -28,35 +28,34 @@
 | ----- | -------------------- | ---- |   
 | Amaya Webster | Benetech | Organizer |
 | Anh Bui | Benetech | DIAGRAM PI / Organizer |
-| Charles LaPierre | Benetech | Organizer / Developer | 
-| Deanna McCusker | Benetech | UI / UX Designer |
+| Charles LaPierre | Benetech | Organizer / Developer / Accessibility / Standards | 
+| Deanna McCusker | Benetech | UI / UX  |
 | Sue-Ann Ma| Benetech | Organizer |
 | Rebecca Luttmer | American Printing House f/t Blind | Developer |
-| Irfan Ali | Educational Testing Service | Developer |
+| Irfan Ali | Educational Testing Service | UI/UX / Developer / Accessibility |
 | Jesse Beach | Facebook | Developer |
-| Doug Schepers | Fizz Studio | Developer |
-| Derek Riemer | Freelance (Starting with Google in July) | Developer |
-| Bruce Walker | Georgia Tech | Educator / Developer |
-| Bryan Garaventa | Level Access, Inc. | Developer |
+| Doug Schepers | Fizz Studio | Developer / Accessibility / Standards |
+| Derek Riemer | Freelance (Starting with Google in July) | Developer / UI/UX / Accessibility |
+| Bruce Walker | Georgia Tech | Educator / Developer / UI/UX |
+| Bryan Garaventa | Level Access, Inc. | Developer / Accessibility / Standards |
 | Kartik Sawhney | Microsoft | Developer |
-| Guy Barker | Microsoft | Developer |
+| Guy Barker | Microsoft | Developer / Accessibility |
 | Marina Vaserman | Open Mind School | Educator |
-| Thaddeus Cambron | Penn State World Campus | Developer |
+| Thaddeus Cambron | Penn State World Campus | Developer / UI/UX / Standards |
 | Michael Kauzmann | PhET Interactive Simulations | Developer |
-| Sina Bahram | Prime Access Consulting, Inc. | Developer |
-| Volker Sorge | Progressive Accessibility Solutions | Educator /  Developer |
+| Sina Bahram | Prime Access Consulting, Inc. | Developer / UI/UX / Accessibility / Standards |
+| Volker Sorge | Progressive Accessibility Solutions | Educator /  Developer / Accessibility |
 | Kesavan Kushalnagar | RIT | Developer |
 | Wayne Dick | Self | Retired Educator / Developer |
-| Arno Gourdol | Self | Developer |
+| Arno Gourdol | Self | Developer / UI/UX / Standards |
 | Shirli | Self | Educator |
 | Dianne Millner | Self | Parent |
 | Travis Snyder | SFUSD | Educator / Domain Expert |
-| Alexa Siu | Stanford University | Student |
+| Alexa Siu | Stanford University | Student / UI/UX |
 | Ann Gulley | University of Auburn at Montgomery - The Logan Project | Domain Expert |
 | Amanda Lannan | University of Central Florida | Student |
-| Annika Muehlbradt | University of Colorado Boulder | Student |
+| Annika Muehlbradt | University of Colorado Boulder | Student / UI/UX / Accessibility |
 | Darren Guinness | University of Colorado Boulder | Developer |
 | Neil Soiffer | Talking Cat Software | Developer |
-| Evan Yamanishi | W. W. Norton & Company | Publisher |
+| Evan Yamanishi | W. W. Norton & Company | Publisher / Developer / UI/UX / Accessibility / Standards |
 | Mateus Teixeira | W. W. Norton & Company | Publisher | 
-
