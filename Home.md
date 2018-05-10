@@ -29,6 +29,7 @@
 | Amaya Webster | Benetech | Organizer |
 | Anh Bui | Benetech | DIAGRAM PI / Organizer |
 | Charles LaPierre | Benetech | Organizer / Developer / Accessibility / Standards | 
+| Clayton Lewis | Benetech / University of Colorado | Organizer / Developer / Accessibility | 
 | Deanna McCusker | Benetech | UI / UX  |
 | Sue-Ann Ma| Benetech | Organizer |
 | Rebecca Luttmer | American Printing House f/t Blind | Developer |
