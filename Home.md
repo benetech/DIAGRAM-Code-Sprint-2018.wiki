@@ -31,31 +31,31 @@
 | Amaya Webster | Benetech | Organizer |
 | Anh Bui | Benetech | DIAGRAM PI / Organizer |
 | Deanna McCusker | Benetech | UI / UX Designer |
-| Mateus Teixeira |  | Publisher | 
-| Neil Soiffer |  | Developer |
-| Thaddeus Cambron |  | Developer |
-| Sina Bahram |  | Developer |
-| Alexa Siu |  | Developer |
-| Kartik Sawhney |  | Developer |
-| Evan Yamanishi |  | Developer |
-| Wayne Dick |  | Developer |
-| Arno Gourdol |  | Developer |
-| Amanda Lannan |  | Developer |
-| Shirli |  | Developer |
-| Travis Snyder |  | Developer |
-| Dianne Millner |  | Developer |
-| Ann Gulley |  | Developer |
-| Jesse Beach |  | Developer |
-| Marina Vaserman |  | Developer |
-| Michael Kauzmann |  | Developer |
-| Kesavan Kushalnagar |  | Developer |
-| Darren Guinness |  | Developer |
-| Doug Schepers |  | Developer |
-| Derek Riemer |  | Developer |
-| Rebecca Luttmer |  | Developer |
-| Bruce Walker |  | Developer |
-| Volker Sorge |  | Developer |
-| Guy Barker |  | Developer |
-| Bryan Garaventa |  | Developer |
-| Annika Muehlbradt |  | Developer |
-| Irfan Ali |  | Developer |
+| Mateus Teixeira | W. W. Norton & Company | Publisher | 
+| Neil Soiffer | Talking Cat Software | Developer |
+| Thaddeus Cambron | Penn State World Campus | Developer |
+| Sina Bahram | Prime Access Consulting, Inc. | Developer |
+| Alexa Siu | Stanford University | Student |
+| Kartik Sawhney | Microsoft | Developer |
+| Evan Yamanishi | W. W. Norton & Company | Developer |
+| Wayne Dick | Self | Retired Educator / Developer |
+| Arno Gourdol | Self | Developer |
+| Amanda Lannan | University of Central Florida | Student |
+| Shirli | Self | Educator |
+| Travis Snyder | SFUSD | Educator / Domain Expert |
+| Dianne Millner | Self | Parent |
+| Ann Gulley | Auburn University at Montgomery - The Logan Project | Domain Expert |
+| Jesse Beach | Facebook | Developer |
+| Marina Vaserman | Open Mind School | Educator |
+| Michael Kauzmann | PhET Interactive Simulations | Developer |
+| Kesavan Kushalnagar | RIT | Developer |
+| Darren Guinness | University of Colorado Boulder | Developer |
+| Doug Schepers | Fizz Studio | Developer |
+| Derek Riemer | Freelance (Starting with Google in July) | Developer |
+| Rebecca Luttmer | American Printing House f/t Blind | Developer |
+| Bruce Walker | Georgia Tech | Educator / Developer |
+| Volker Sorge | Progressive Accessibility Solutions | Educator /  Developer |
+| Guy Barker | Microsoft | Developer |
+| Bryan Garaventa | Level Access, Inc. | Developer |
+| Annika Muehlbradt | University of Colorado Boulder | Student |
+| Irfan Ali | Educational Testing Service | Developer |
