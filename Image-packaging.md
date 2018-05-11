@@ -1,5 +1,6 @@
 # Background Information
 
+i.e., additional information offscreen, steganography
 
 # People Interested from Survey
 
