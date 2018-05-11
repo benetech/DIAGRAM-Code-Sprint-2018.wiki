@@ -1,17 +1,17 @@
 # Code-Sprint Ideas
-* AI/Machine Learning/Natural Language Processing
-* Accessible Math
-* Automated remediation/transcription of digital content
-* Personalization
-* Speech Synthesis Markup Language (SSML)
-* Improved Extended Image Description UX
-* Image packaging
-* Annotations
-* Interactives/Simulations
-* Home devices
-* Multimodal tactile devices
-* Wearables
-* Accessible Code Repository
+* [[AI/Machine Learning/Natural Language Processing]]
+* [[Accessible Math]]
+* [[Automated remediation/transcription of digital content]]
+* [[Personalization]]
+* [[Speech Synthesis Markup Language (SSML)]]
+* [[Improved Extended Image Description UX]]
+* [[Image packaging]]
+* [[Annotations]]
+* [[Interactives/Simulations]]
+* [[Home devices]]
+* [[Multimodal tactile devices]]
+* [[Wearables]]
+* [[Accessible Code Repository]]
 
 
 # Logistics
