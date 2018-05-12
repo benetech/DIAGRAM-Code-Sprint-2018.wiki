@@ -2,11 +2,15 @@
 
 
 # People Interested from Survey
+* Kesavan Kushalnagar
+* Marina Vaserman
+* Shirli
+* Thaddeus Cambron
+* Wayne Dick
 
 
 # Project Members (Ideally 5)
-
-*  (Team Lead)
+* Thaddeus Cambron (Team Lead)
 * 
 * 
 *
