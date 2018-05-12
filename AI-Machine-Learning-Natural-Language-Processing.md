@@ -3,8 +3,8 @@
 e.g: reverse engineering charts/graphs, math dictation, image labelling/tagging
 
 # People Interested from Survey
-* Andrew Ringler
 * Amanda Lannan
+* Andrew Ringler
 * Doug Schepers
 * Evan Yamanishi
 * Kartik Sawhney
