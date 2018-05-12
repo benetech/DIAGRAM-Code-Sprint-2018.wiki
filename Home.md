@@ -41,7 +41,7 @@
 | Bryan Garaventa | Level Access, Inc. | Developer / Accessibility / Standards |
 | Kartik Sawhney | Microsoft | Developer |
 | Guy Barker | Microsoft | Developer / Accessibility |
-| Andrew Ringler | MIT | Developer |
+| Andrew Ringler | MIT | Educator / Developer / UI/UX / Standards |
 | Marina Vaserman | Open Mind School | Educator |
 | Thaddeus Cambron | Penn State World Campus | Developer / UI/UX / Standards |
 | Michael Kauzmann | PhET Interactive Simulations | Developer |
