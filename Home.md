@@ -60,4 +60,4 @@
 | Darren Guinness | University of Colorado Boulder | Developer |
 | Neil Soiffer | Talking Cat Software | Developer |
 | Evan Yamanishi | W. W. Norton & Company | Publisher / Developer / UI/UX / Accessibility / Standards |
-| Mateus Teixeira | W. W. Norton & Company | Publisher | 
+| Mateus Teixeira | W. W. Norton & Company | Publisher / Production / Standards | 
