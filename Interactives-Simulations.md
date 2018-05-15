@@ -6,7 +6,7 @@
 * Derek Riemer
 * Jesse Beach
 * Michael Kauzmann
-*
+* Beth Powel
 
 
 # Project Members (Ideally 5)
