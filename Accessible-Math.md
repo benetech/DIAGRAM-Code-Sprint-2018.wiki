@@ -1,8 +1,12 @@
 # Background Information
 
-(e.g., Benetech Math Editor, Math Detective, Mayan number counting)
+* [[Accessible Math Editor]]
+* [[Accessible Math Detective]]
+* [[Accessible Math Mayan Number Counting]]
+
 
 # People Interested from Survey
+(Not Yet placed in any projects)
 * Amanda Lannan
 * Bruce Walker
 * Darren Guinness
