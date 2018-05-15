@@ -47,6 +47,7 @@
 | Michael Kauzmann | PhET Interactive Simulations | Developer | <ul><li>AI/ML</li><li>Interactives</li><li>Multimodal tactiles</li></ul> |
 | Sina Bahram | Prime Access Consulting, Inc. | Developer / UI/UX / Accessibility / Standards | <ul><li>AI/ML</li><li>Image Packaging</li><li>Home Devices</li></ul> |
 | Volker Sorge | Progressive Accessibility Solutions | Educator /  Developer / Accessibility | <ul><li>Accessible Math</li><li>SSML</li><li>Multimodal Tactiles</li></ul> |
+| Beth Powell | My City School | Educator | <ul><li>Accessible Math</li><li>Personalization</li><li>Interactives</li></ul> |
 | Kesavan Kushalnagar | RIT | Developer | <ul><li>AI/ML</li><li>Personalization</li><li>Home Devices</li></ul> |
 | Wayne Dick | Self | Retired Educator / Developer | <ul><li>Personalization</li><li>Ext Description UI/UX</li><li>Accessible Repo</li></ul> |
 | Arno Gourdol | Self | Developer / UI/UX / Standards | <ul><li>Accessible Math</li><li>SSML</li><li>Accessible Repo</li></ul> |
