@@ -21,7 +21,7 @@
 
 **When**: June 9th-10th (Saturday & Sunday), approximately 9AM-6PM each day 
 
-**Where**: [Microsoft Conference Center](https://www.google.com/maps/place/600+N+Mathilda+Ave,+Sunnyvale,+CA+94085/@37.3931779,-122.0290382,16.75z/data=!4m13!1m7!3m6!1s0x808fb652e134c439:0x14f6917031c9e9cc!2s600+N+Mathilda+Ave,+Sunnyvale,+CA+94085!3b1!8m2!3d37.3928399!4d-122.0291827!3m4!1s0x808fb652e134c439:0x14f6917031c9e9cc!8m2!3d37.3928399!4d-122.0291827) Sunnyvale, California 94085
+**Where**: [Microsoft Conference Center](https://www.google.com/maps/place/1020+Enterprise+Way,+Sunnyvale,+CA+94089/@37.4039494,-122.0358914,18.24z/data=!4m5!3m4!1s0x808fb7a6f9657325:0xcbb314062d84addb!8m2!3d37.4040033!4d-122.0349554), 1020 Enterprise Way Sunnyvale, California 94085
 
 # Attendees
 | Name | Company / Affiliation | Role | Interested Projects |
@@ -32,8 +32,8 @@
 | Clayton Lewis | Benetech / University of Colorado | Organizer / Developer / Accessibility |   |
 | Deanna McCusker | Benetech | UI / UX  |  |
 | Sue-Ann Ma| Benetech | Organizer |  |
-| Rebecca Luttmer | American Printing House f/t Blind | Developer | <ul><li>item1</li><li>item2</li><li>item3</li></ul> |
-| Irfan Ali | Educational Testing Service | UI/UX / Developer / Accessibility | <ul><li>item1</li><li>item2</li><li>item3</li></ul> |
+| Rebecca Luttmer | American Printing House f/t Blind | Developer | <ul><li>a11y math</li><li>automated remediation</li><li>item3</li></ul> |
+| Irfan Ali | Educational Testing Service | UI/UX / Developer / Accessibility | <ul><li>SSML</li><li>Img Packaging</li><li>Code Repo</li></ul> |
 | Jesse Beach | Facebook | Developer | <ul><li>item1</li><li>item2</li><li>item3</li></ul> |
 | Doug Schepers | Fizz Studio | Developer / Accessibility / Standards | <ul><li>item1</li><li>item2</li><li>item3</li></ul> |
 | Derek Riemer | Freelance (Starting with Google in July) | Developer / UI/UX / Accessibility | <ul><li>item1</li><li>item2</li><li>item3</li></ul> |
@@ -53,7 +53,7 @@
 | Shirli | Self | Educator |  |
 | Travis Snyder | SFUSD | Educator / Domain Expert | <ul><li>item1</li><li>item2</li><li>item3</li></ul> |
 | Alexa Siu | Stanford University | Student / UI/UX | <ul><li>item1</li><li>item2</li><li>item3</li></ul> |
-| Ann Gulley | University of Auburn at Montgomery - The Logan Project | Domain Expert | <ul><li>item1</li><li>item2</li><li>item3</li></ul> |
+| Ann Gulley | University of Auburn at Montgomery - The Logan Project | Domain Expert | <ul><li>a11y math</li><li></li><li></li></ul> |
 | Amanda Lannan | University of Central Florida | Student | <ul><li>item1</li><li>item2</li><li>item3</li></ul> |
 | Annika Muehlbradt | University of Colorado Boulder | Student / UI/UX / Accessibility | <ul><li>item1</li><li>item2</li><li>item3</li></ul> |
 | Darren Guinness | University of Colorado Boulder | Developer | <ul><li>item1</li><li>item2</li><li>item3</li></ul> |
