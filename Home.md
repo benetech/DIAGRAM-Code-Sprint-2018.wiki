@@ -51,7 +51,6 @@
 | Wayne Dick | Self | Retired Educator / Developer |
 | Arno Gourdol | Self | Developer / UI/UX / Standards |
 | Shirli | Self | Educator |
-| Dianne Millner | Self | Parent |
 | Travis Snyder | SFUSD | Educator / Domain Expert |
 | Alexa Siu | Stanford University | Student / UI/UX |
 | Ann Gulley | University of Auburn at Montgomery - The Logan Project | Domain Expert |
