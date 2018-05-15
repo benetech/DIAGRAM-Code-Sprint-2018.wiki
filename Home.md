@@ -32,14 +32,14 @@
 | Clayton Lewis | Benetech / University of Colorado | Organizer / Developer / Accessibility |   |
 | Deanna McCusker | Benetech | UI / UX  |  |
 | Sue-Ann Ma| Benetech | Organizer |  |
-| Rebecca Luttmer | American Printing House f/t Blind | Developer | <ul><li>a11y math</li><li>automated remediation</li></ul> |
+| Rebecca Luttmer | American Printing House f/t Blind | Developer | <ul><li>accessibility math</li><li>automated remediation</li></ul> |
 | Irfan Ali | Educational Testing Service | UI/UX / Developer / Accessibility | <ul><li>SSML</li><li>Img Packaging</li><li>Code Repo</li></ul> |
 | Jesse Beach | Facebook | Developer | <ul><li>Interactives</li><li>Home Devices</li><li>Games</li></ul> |
 | Doug Schepers | Fizz Studio | Developer / Accessibility / Standards | <ul><li>AI/ML</li><li>Image Packaging</li><li>Annotations</li></ul> |
 | Derek Riemer | Freelance (Starting with Google in July) | Developer / UI/UX / Accessibility | <ul><li>Accessible Math</li><li>Ext. Image Descriptions UI/UX</li><li>Interactives</li></ul> |
 | Bruce Walker | Georgia Tech | Educator / Developer / UI/UX | <ul><li>Accessible Math</li><li>Home Devices</li><li>Wearables</li></ul> |
 | Bryan Garaventa | Level Access, Inc. | Developer / Accessibility / Standards | <ul><li>Accessible Repo</li></ul> |
-| Kartik Sawhney | Microsoft | Developer | <ul><li>AI/ML</li><li>A11Y Math</li><li>Wearables</li></ul> |
+| Kartik Sawhney | Microsoft | Developer | <ul><li>AI/ML</li><li>Accessible Math</li><li>Wearables</li></ul> |
 | Guy Barker | Microsoft | Developer / Accessibility | <ul><li>Accessible Math</li></ul> |
 | Andrew Ringler | MIT | Educator / Developer / UI/UX / Standards | <ul><li>AI/ML</li><li>Interactives</li><li>Home Devices</li></ul> |
 | Marina Vaserman | Open Mind School | Educator | <ul><li>Personalization</li><li>Wearables</li><li>Accessible Repo</li></ul> |
@@ -48,12 +48,12 @@
 | Sina Bahram | Prime Access Consulting, Inc. | Developer / UI/UX / Accessibility / Standards | <ul><li>AI/ML</li><li>Image Packaging</li><li>Home Devices</li></ul> |
 | Volker Sorge | Progressive Accessibility Solutions | Educator /  Developer / Accessibility | <ul><li>Accessible Math</li><li>SSML</li><li>Multimodal Tactiles</li></ul> |
 | Kesavan Kushalnagar | RIT | Developer | <ul><li>AI/ML</li><li>Personalization</li><li>Home Devices</li></ul> |
-| Wayne Dick | Self | Retired Educator / Developer | <ul><li>Personalization</li><li>Ext Description UI/UX</li><li>A11Y Repo</li></ul> |
+| Wayne Dick | Self | Retired Educator / Developer | <ul><li>Personalization</li><li>Ext Description UI/UX</li><li>Accessible Repo</li></ul> |
 | Arno Gourdol | Self | Developer / UI/UX / Standards | <ul><li>Accessible Math</li><li>SSML</li><li>Accessible Repo</li></ul> |
 | Shirli | Self | Educator | <ul><li>Auto-Transcription</li><li>Personalization</li><li>Home Devices</li></ul> |
 | Travis Snyder | SFUSD | Educator / Domain Expert | <ul><li>Accessible Math</li><li>Accessible Math</li><li>Distraction Management</li></ul> |
 | Alexa Siu | Stanford University | Student / UI/UX | <ul><li>MultiModal Tactiles</li><li>Wearables</li><li></li></ul> |
-| Ann Gulley | University of Auburn at Montgomery - The Logan Project | Domain Expert | <ul><li>a11y math</li><li></li><li></li></ul> |
+| Ann Gulley | University of Auburn at Montgomery - The Logan Project | Domain Expert | <ul><li>Accessible math</li><li></li><li></li></ul> |
 | Sharmila Roy | University of California at Santa Cruz | Student | <ul><li>Accessible Math</li><li>Interactives</li><li>Multimodal Tactiles</li></ul> |
 | Amanda Lannan | University of Central Florida | Student | <ul><li>AI/ML</li><li>Accessible Math</li><li>Wearables</li></ul> |
 | Annika Muehlbradt | University of Colorado Boulder | Student / UI/UX / Accessibility | <ul><li>Home Devices</li><li>Multimodal Tactiles</li><li>Wearables</li></ul> |
