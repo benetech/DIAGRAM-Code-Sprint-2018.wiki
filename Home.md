@@ -34,29 +34,29 @@
 | Sue-Ann Ma| Benetech | Organizer |  |
 | Rebecca Luttmer | American Printing House f/t Blind | Developer | <ul><li>a11y math</li><li>automated remediation</li><li>item3</li></ul> |
 | Irfan Ali | Educational Testing Service | UI/UX / Developer / Accessibility | <ul><li>SSML</li><li>Img Packaging</li><li>Code Repo</li></ul> |
-| Jesse Beach | Facebook | Developer | <ul><li>item1</li><li>item2</li><li>item3</li></ul> |
-| Doug Schepers | Fizz Studio | Developer / Accessibility / Standards | <ul><li>item1</li><li>item2</li><li>item3</li></ul> |
+| Jesse Beach | Facebook | Developer | <ul><li>Interactives</li><li>Home Devices</li><li>Games</li></ul> |
+| Doug Schepers | Fizz Studio | Developer / Accessibility / Standards | <ul><li>AI/ML</li><li>Image Packaging</li><li>Annotations</li></ul> |
 | Derek Riemer | Freelance (Starting with Google in July) | Developer / UI/UX / Accessibility | <ul><li>item1</li><li>item2</li><li>item3</li></ul> |
 | Bruce Walker | Georgia Tech | Educator / Developer / UI/UX | <ul><li>item1</li><li>item2</li><li>item3</li></ul> |
 | Bryan Garaventa | Level Access, Inc. | Developer / Accessibility / Standards | <ul><li>item1</li><li>item2</li><li>item3</li></ul> |
-| Kartik Sawhney | Microsoft | Developer | <ul><li>item1</li><li>item2</li><li>item3</li></ul> |
+| Kartik Sawhney | Microsoft | Developer | <ul><li>AI/ML</li><li>A11Y Math</li><li>Wearables</li></ul> |
 | Guy Barker | Microsoft | Developer / Accessibility | <ul><li>item1</li><li>item2</li><li>item3</li></ul> |
 | Andrew Ringler | MIT | Educator / Developer / UI/UX / Standards | <ul><li>item1</li><li>item2</li><li>item3</li></ul> |
-| Marina Vaserman | Open Mind School | Educator | <ul><li>item1</li><li>item2</li><li>item3</li></ul> |
-| Thaddeus Cambron | Penn State World Campus | Developer / UI/UX / Standards | <ul><li>item1</li><li>item2</li><li>item3</li></ul> |
-| Michael Kauzmann | PhET Interactive Simulations | Developer | <ul><li>item1</li><li>item2</li><li>item3</li></ul> |
-| Sina Bahram | Prime Access Consulting, Inc. | Developer / UI/UX / Accessibility / Standards | <ul><li>item1</li><li>item2</li><li>item3</li></ul> |
+| Marina Vaserman | Open Mind School | Educator | <ul><li>Personalization</li><li>Wearables</li><li>Accessible Repo</li></ul> |
+| Thaddeus Cambron | Penn State World Campus | Developer / UI/UX / Standards | <ul><li>Personalization</li><li>Accessible Repo</li><li></li></ul> |
+| Michael Kauzmann | PhET Interactive Simulations | Developer | <ul><li>AI/ML</li><li>Interactives</li><li>Multimodal tactiles</li></ul> |
+| Sina Bahram | Prime Access Consulting, Inc. | Developer / UI/UX / Accessibility / Standards | <ul><li>AI/ML</li><li>Image Packaging</li><li>Home Devices</li></ul> |
 | Volker Sorge | Progressive Accessibility Solutions | Educator /  Developer / Accessibility | <ul><li>item1</li><li>item2</li><li>item3</li></ul> |
-| Kesavan Kushalnagar | RIT | Developer | <ul><li>item1</li><li>item2</li><li>item3</li></ul> |
-| Wayne Dick | Self | Retired Educator / Developer | <ul><li>item1</li><li>item2</li><li>item3</li></ul> |
-| Arno Gourdol | Self | Developer / UI/UX / Standards | <ul><li>item1</li><li>item2</li><li>item3</li></ul> |
-| Shirli | Self | Educator |  |
-| Travis Snyder | SFUSD | Educator / Domain Expert | <ul><li>item1</li><li>item2</li><li>item3</li></ul> |
-| Alexa Siu | Stanford University | Student / UI/UX | <ul><li>item1</li><li>item2</li><li>item3</li></ul> |
+| Kesavan Kushalnagar | RIT | Developer | <ul><li>AI/ML</li><li>Personalization</li><li>Home Devices</li></ul> |
+| Wayne Dick | Self | Retired Educator / Developer | <ul><li>Personalization</li><li>Ext Description UI/UX</li><li>A11Y Repo</li></ul> |
+| Arno Gourdol | Self | Developer / UI/UX / Standards | <ul><li>Accessible Math</li><li>SSML</li><li>Accessible Repo</li></ul> |
+| Shirli | Self | Educator | <ul><li>Auto-Transcription</li><li>Personalization</li><li>Home Devices</li></ul> |
+| Travis Snyder | SFUSD | Educator / Domain Expert | <ul><li>Accessible Math</li><li>Accessible Math</li><li>Distraction Management</li></ul> |
+| Alexa Siu | Stanford University | Student / UI/UX | <ul><li>MultiModal Tactiles</li><li>Wearables</li><li></li></ul> |
 | Ann Gulley | University of Auburn at Montgomery - The Logan Project | Domain Expert | <ul><li>a11y math</li><li></li><li></li></ul> |
-| Amanda Lannan | University of Central Florida | Student | <ul><li>item1</li><li>item2</li><li>item3</li></ul> |
+| Amanda Lannan | University of Central Florida | Student | <ul><li>AI/ML</li><li>Accessible Math</li><li>Wearables</li></ul> |
 | Annika Muehlbradt | University of Colorado Boulder | Student / UI/UX / Accessibility | <ul><li>item1</li><li>item2</li><li>item3</li></ul> |
-| Darren Guinness | University of Colorado Boulder | Developer | <ul><li>item1</li><li>item2</li><li>item3</li></ul> |
-| Neil Soiffer | Talking Cat Software | Developer | <ul><li>item1</li><li>item2</li><li>item3</li></ul> |
-| Evan Yamanishi | W. W. Norton & Company | Publisher / Developer / UI/UX / Accessibility / Standards |<ul><li>item1</li><li>item2</li><li>item3</li></ul> |
-| Mateus Teixeira | W. W. Norton & Company | Publisher / Production / Standards | <ul><li>item1</li><li>item2</li><li>item3</li></ul>  |
+| Darren Guinness | University of Colorado Boulder | Developer | <ul><li>Accessible Math</li><li>Interactives</li><li>Multimodal interactives</li></ul> |
+| Neil Soiffer | Talking Cat Software | Developer | <ul><li>AI/ML</li><li> Accessible Math</li><li>SSML</li></ul> |
+| Evan Yamanishi | W. W. Norton & Company | Publisher / Developer / UI/UX / Accessibility / Standards |<ul><li>AI/ML</li><li>Auto-Remediation</li><li>Annotations</li></ul> |
+| Mateus Teixeira | W. W. Norton & Company | Publisher / Production / Standards | <ul><li>AI/ML</li><li> Accessible Math</li><li>Auto-Remediation</li></ul>  |
