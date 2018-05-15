@@ -1,6 +1,8 @@
 # Code-Sprint Ideas
 * [[AI/Machine Learning/Natural Language Processing]]
-* [[Accessible Math]]
+* [[Accessible Math Editor]]
+* [[Accessible Math Detective]]
+* [[Accessible Math Mayan Number Counting]]
 * [[Automated remediation/transcription of digital content]]
 * [[Personalization]]
 * [[Speech Synthesis Markup Language (SSML)]]
