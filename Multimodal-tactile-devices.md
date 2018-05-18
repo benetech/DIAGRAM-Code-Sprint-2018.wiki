@@ -5,7 +5,6 @@
 * Alexa Siu
 * Annika Muehlbradt
 * Darren Guinness
-* Dianne Millner
 * Michael Kauzmann
 * Volker Sorge
 * 
