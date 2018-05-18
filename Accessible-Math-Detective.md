@@ -2,6 +2,6 @@
 
 # Project: Math Detective
 * Ron Ellis (Lead)
-* Miguel Juarez
-* Shane Lian
+* Miguel Juarez (?)
+* Shane Lian (?)
 *
