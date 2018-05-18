@@ -5,6 +5,7 @@
 * Neil Soiffer (Lead)
 * Ann Gulley
 * Arno Gourdol
-* (Kelly Davis?)
-* (UX person - Deanna?)
+* Irfan Ali (?)
+* Kelly Davis (?)
+* UX person - TBD
 *
