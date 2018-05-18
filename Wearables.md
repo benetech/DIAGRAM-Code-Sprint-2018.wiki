@@ -7,7 +7,6 @@ E.g. Glasses
 * Amanda Lannan
 * Annika Muehlbradt
 * Bruce Walker
-* Dianne Millner
 * Kartik Sawhney
 * Marina Vaserman
 * 
