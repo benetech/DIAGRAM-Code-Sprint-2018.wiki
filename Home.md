@@ -32,6 +32,7 @@
 | Ron Ellis | Benetech | Developer | <ul><li>AI/ML</li><li>Accessible Math</li><li>Auto-Remediation</li></ul> |
 | Sue-Ann Ma | Benetech | Organizer |  |
 | Rebecca Luttmer | American Printing House f/t Blind | Developer | <ul><li>accessibility math</li><li>automated remediation</li></ul> |
+| Ana Cristina Mendonsa-Garaventa | California Department of Rehabilitation |<ul><li>Interactives</li><li>Home Devices</li><li>Wearables</li></ul> |
 | Irfan Ali | Educational Testing Service | UI/UX / Developer / Accessibility | <ul><li>SSML</li><li>Image Packaging</li><li>Code Repo</li></ul> |
 | Jesse Beach | Facebook | Developer | <ul><li>Interactives</li><li>Home Devices</li><li>Games</li></ul> |
 | Doug Schepers | Fizz Studio | Developer / Accessibility / Standards | <ul><li>AI/ML</li><li>Image Packaging</li><li>Annotations</li></ul> |
