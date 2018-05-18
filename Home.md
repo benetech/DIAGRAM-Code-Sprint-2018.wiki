@@ -1,7 +1,7 @@
 # Code-Sprint Ideas
 * [[Accessible Code Repository]]
-* [[Accessible Math Editor]]
-* [[Accessible Math Detective]] / [[Automated remediation/transcription of digital content]]
+* [[Math Editor]]
+* [[Math Detective]] / [[Automated remediation/transcription of digital content]]
 * [[Math Mayan Number Counting]]
 * [[Personalization]]
 * [[Home devices]]
