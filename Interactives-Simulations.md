@@ -5,12 +5,9 @@
 * Darren Guinness
 * Derek Riemer
 * Jesse Beach
-* Michael Kauzmann
-* Beth Powel
-
 
 # Project Members (Ideally 5)
-*  (Team Lead)
+* Michael Kauzmann (Team Lead)
 * 
 * 
 *
