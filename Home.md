@@ -1,19 +1,20 @@
 # Code-Sprint Ideas
-* [[AI/Machine Learning/Natural Language Processing]]
+* [[Accessible Code Repository]]
 * [[Accessible Math Editor]]
 * [[Accessible Math Detective]]
 * [[Accessible Math Mayan Number Counting]]
 * [[Automated remediation/transcription of digital content]]
 * [[Personalization]]
 * [[Speech Synthesis Markup Language (SSML)]]
-* [[Improved Extended Image Description UX]]
 * [[Image packaging]]
 * [[Annotations]]
 * [[Interactives/Simulations]]
 * [[Home devices]]
 * [[Multimodal tactile devices]]
+* [[Improved Extended Image Description UX]]
 * [[Wearables]]
-* [[Accessible Code Repository]]
+* [[AI/Machine Learning/Natural Language Processing]]
+
 
 
 # Logistics
