@@ -2,7 +2,7 @@
 * [[Accessible Code Repository]]
 * [[Math Editor]]
 * [[Math Detective]] / [[Automated remediation/transcription of digital content]]
-* [[Math Mayan Number Counting]]
+* [[Mayan Number Counting]]
 * [[Personalization]]
 * [[Home devices]]
 * [[Interactives/Simulations]]
