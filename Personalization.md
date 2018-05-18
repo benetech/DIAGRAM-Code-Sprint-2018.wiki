@@ -7,7 +7,7 @@
 * Shirli
 * Thaddeus Cambron
 * Wayne Dick
-* Beth Powel
+* Beth Powell
 
 
 # Project Members (Ideally 5)
