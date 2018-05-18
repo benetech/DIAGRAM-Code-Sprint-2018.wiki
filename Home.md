@@ -29,7 +29,8 @@
 | Charles LaPierre | Benetech | Organizer / Developer / Accessibility / Standards |   |
 | Clayton Lewis | Benetech / University of Colorado | Organizer / Developer / Accessibility |   |
 | Deanna McCusker | Benetech | UI / UX  |  |
-| Sue-Ann Ma| Benetech | Organizer |  |
+| Ron Ellis | Benetech | Developer | <ul><li>AI/ML</li><li>Accessible Math</li><li>Auto-Remediation</li></ul> |
+| Sue-Ann Ma | Benetech | Organizer |  |
 | Rebecca Luttmer | American Printing House f/t Blind | Developer | <ul><li>accessibility math</li><li>automated remediation</li></ul> |
 | Irfan Ali | Educational Testing Service | UI/UX / Developer / Accessibility | <ul><li>SSML</li><li>Image Packaging</li><li>Code Repo</li></ul> |
 | Jesse Beach | Facebook | Developer | <ul><li>Interactives</li><li>Home Devices</li><li>Games</li></ul> |
