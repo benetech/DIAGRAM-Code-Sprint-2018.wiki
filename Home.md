@@ -1,3 +1,8 @@
+# Logistics
+2018 DIAGRAM Code Sprint
+Dates: June 9th-10th (Saturday & Sunday), approximately 9AM-6PM each day 
+Location: [Microsoft Conference Center](https://www.google.com/maps/place/1020+Enterprise+Way,+Sunnyvale,+CA+94089/@37.4039494,-122.0358914,18.24z/data=!4m5!3m4!1s0x808fb7a6f9657325:0xcbb314062d84addb!8m2!3d37.4040033!4d-122.0349554), 1020 Enterprise Way Sunnyvale, California 94085
+
 # Code-Sprint Ideas
 * [[Accessible Code Repository]]
 * [[Math Editor]]
@@ -14,17 +19,6 @@
 * [[Speech Synthesis Markup Language (SSML)]]
 * [[Wearables]]
 * [[AI/Machine Learning/Natural Language Processing]]
-
-
-
-# Logistics
-**Who**: coders, educators, PWD, friends and family of a PWD, designers, accessibility experts, or anyone with ideas for how technology can better support differently-abled students 
-
-**What**: 2018 DIAGRAM Code Sprint, supporting students with disabilities and learning differences 
-
-**When**: June 9th-10th (Saturday & Sunday), approximately 9AM-6PM each day 
-
-**Where**: [Microsoft Conference Center](https://www.google.com/maps/place/1020+Enterprise+Way,+Sunnyvale,+CA+94089/@37.4039494,-122.0358914,18.24z/data=!4m5!3m4!1s0x808fb7a6f9657325:0xcbb314062d84addb!8m2!3d37.4040033!4d-122.0349554), 1020 Enterprise Way Sunnyvale, California 94085
 
 # Attendees
 | Name | Company / Affiliation | Role | Interested Projects |
