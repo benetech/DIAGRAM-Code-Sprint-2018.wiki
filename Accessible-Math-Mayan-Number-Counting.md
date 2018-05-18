@@ -1,7 +1,7 @@
 # Background Information
 
 # Project: Mayan Numbers
-* Clayton (?)
+* Clayton Lewis (?)
 * Beth Powell
 * 
 *
