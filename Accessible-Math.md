@@ -1,8 +1,8 @@
 # Background Information
 
-* [[Accessible Math Editor]]
-* [[Accessible Math Detective]]
-* [[Accessible Math Mayan Number Counting]]
+* [[Math Editor]]
+* [[Math Detective]]
+* [[Mayan Number Counting]]
 
 
 # People Interested from Survey
