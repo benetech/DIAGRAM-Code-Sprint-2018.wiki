@@ -40,7 +40,7 @@
 | Derek Riemer | Freelance (Starting with Google in July) | Developer / UI/UX / Accessibility | <ul><li>Accessible Math</li><li>Ext. Image Descriptions UI/UX</li><li>Interactives</li></ul> |
 | Bruce Walker | Georgia Tech | Educator / Developer / UI/UX | <ul><li>Accessible Math</li><li>Home Devices</li><li>Wearables</li></ul> |
 | Bryan Garaventa | Level Access, Inc. | Developer / Accessibility / Standards | <ul><li>Accessible Repo</li></ul> |
-| Thaddeus Cambron | Macys / Penn State World Campus | Developer / UI/UX / Standards | <ul><li>Personalization</li><li>Accessible Repo</li><li></li></ul> |
+| Thaddeus Cambron | Macys / Penn State World Campus | Developer / UI/UX / Standards | <ul><li>Personalization</li><li>Accessible Repo</li></ul> |
 | Trenton Lawton | Macys | Developer | <ul><li>Personalization</li><li>AI/ML</li><li>SSML</li></ul>|
 | Guy Barker | Microsoft | Developer / Accessibility | <ul><li>Accessible Math</li></ul> |
 | Kartik Sawhney | Microsoft | Developer / Accessibility| <ul><li>AI/ML</li><li>Accessible Math</li><li>Wearables</li></ul> | Sujeeth Thirumalai | Microsoft | Developer | <ul>AI/ML</li><li>Accessible Math</li><li>Automated Remediation</li></ul> |
@@ -59,7 +59,7 @@
 | Jingyi Li | Stanford University| Student | <ul><li>Code Repository</li><li>AI/ML</li><li>Tactiles</li></ul>|
 | Alexa Siu | Stanford University | Student / UI/UX  | <ul><li>MultiModal Tactiles</li><li>Wearables</li><li></li></ul> |
 | Kevin Yang | Stanford University | Developer | <ul><li>AI/ML</li><li>SSML</li><li>Interactives</li></ul>|
-| Ann Gulley | University of Auburn at Montgomery - The Logan Project | Domain Expert/ Math | <ul><li>Accessible math</li><li></li><li></li></ul> |
+| Ann Gulley | University of Auburn at Montgomery - The Logan Project | Domain Expert/ Math | <ul><li>Accessible math</li></ul> |
 | Sharmila Roy | University of California at Santa Cruz | Student | <ul><li>Accessible Math</li><li>Interactives</li><li>Multimodal Tactiles</li></ul> |
 | Amanda Lannan | University of Central Florida | Student | <ul><li>AI/ML</li><li>Accessible Math</li><li>Wearables</li></ul> |
 | Annika Muehlbradt | University of Colorado Boulder | Student / UI/UX / Accessibility | <ul><li>Home Devices</li><li>Multimodal Tactiles</li><li>Wearables</li></ul> |
