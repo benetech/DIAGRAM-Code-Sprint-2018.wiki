@@ -1,5 +1,7 @@
 # Background Information
 
+Here is a [link to the enhanced UI Extended Image Descriptions project](https://github.com/benetech/DIAGRAM-Code-Sprint-2018/tree/master/Projects/Extended-Descriptions) complete with background information on what is needed.
+
 # People Interested from Survey
 * Derek Riemer 
 * Wayne Dick
