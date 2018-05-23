@@ -57,7 +57,7 @@
 | Shirli | Self | Educator | <ul><li>Auto-Transcription</li><li>Personalization</li><li>Home Devices</li></ul> |
 | Travis Snyder | SFUSD | Educator / Domain Expert | <ul><li>Accessible Math</li><li>Accessible Math</li><li>Distraction Management</li></ul> |
 | Jingyi Li | Stanford University| Student | <ul><li>Code Repository</li><li>AI/ML</li><li>Tactiles</li></ul>|
-| Alexa Siu | Stanford University | Student / UI/UX  | <ul><li>MultiModal Tactiles</li><li>Wearables</li><li></li></ul> |
+| Alexa Siu | Stanford University | Student / UI/UX  | <ul><li>MultiModal Tactiles</li><li>Wearables</li></ul> |
 | Kevin Yang | Stanford University | Developer | <ul><li>AI/ML</li><li>SSML</li><li>Interactives</li></ul>|
 | Ann Gulley | University of Auburn at Montgomery - The Logan Project | Domain Expert/ Math | <ul><li>Accessible math</li></ul> |
 | Sharmila Roy | University of California at Santa Cruz | Student | <ul><li>Accessible Math</li><li>Interactives</li><li>Multimodal Tactiles</li></ul> |
