@@ -39,6 +39,7 @@
 | Doug Schepers | Fizz Studio | Developer / Accessibility / Standards | <ul><li>AI/ML</li><li>Image Packaging</li><li>Annotations</li></ul> |
 | Derek Riemer | Freelance (Starting with Google in July) | Developer / UI/UX / Accessibility | <ul><li>Accessible Math</li><li>Ext. Image Descriptions UI/UX</li><li>Interactives</li></ul> |
 | Bruce Walker | Georgia Tech | Educator / Developer / UI/UX | <ul><li>Accessible Math</li><li>Home Devices</li><li>Wearables</li></ul> |
+| Alan Harnum | Inclusive Design Research Centre, OCAD University | developer | <ul><li>Homework</li><li>focus and study timers</li> |
 | Bryan Garaventa | Level Access, Inc. | Developer / Accessibility / Standards | <ul><li>Accessible Repo</li></ul> |
 | Thaddeus Cambron | Macys / Penn State World Campus | Developer / UI/UX / Standards | <ul><li>Personalization</li><li>Accessible Repo</li></ul> |
 | Trenton Lawton | Macys | Developer | <ul><li>Personalization</li><li>AI/ML</li><li>SSML</li></ul>|
@@ -57,6 +58,7 @@
 | Shirli | Self | Educator | <ul><li>Auto-Transcription</li><li>Personalization</li><li>Home Devices</li></ul> |
 | Travis Snyder | SFUSD | Educator / Domain Expert | <ul><li>Accessible Math</li><li>Accessible Math</li><li>Distraction Management</li></ul> |
 | Jingyi Li | Stanford University| Student | <ul><li>Code Repository</li><li>AI/ML</li><li>Tactiles</li></ul>|
+| Enamul Hoque Prince | Stanford University | | <ul><li>AI/ML</li><li>Accessible Math</li><li>Interactives</li> |
 | Alexa Siu | Stanford University | Student / UI/UX  | <ul><li>MultiModal Tactiles</li><li>Wearables</li></ul> |
 | Kevin Yang | Stanford University | Developer | <ul><li>AI/ML</li><li>SSML</li><li>Interactives</li></ul>|
 | Ann Gulley | University of Auburn at Montgomery - The Logan Project | Domain Expert/ Math | <ul><li>Accessible math</li></ul> |
