@@ -34,9 +34,7 @@
 | Rebecca Luttmer | American Printing House f/t Blind | Developer | <ul><li>accessibility math</li><li>automated remediation</li></ul> |
 | Ana Cristina Mendonsa-Garaventa | California Department of Rehabilitation | Domain Expert |<ul><li>Interactives</li><li>Home Devices</li><li>Wearables</li></ul> |
 | Shri Lakshmanan | De Anza College | Student | <ul><li>AI/ML</li><li>Accessible Math</li><li>Image Descritpions</li></ul>|
-
 | Irfan Ali | Educational Testing Service | UI/UX / Developer / Accessibility | <ul><li>SSML</li><li>Image Packaging</li><li>Code Repo</li></ul> |
-
 | Jesse Beach | Facebook | Developer | <ul><li>Interactives</li><li>Home Devices</li><li>Games</li></ul> |
 | Doug Schepers | Fizz Studio | Developer / Accessibility / Standards | <ul><li>AI/ML</li><li>Image Packaging</li><li>Annotations</li></ul> |
 | Derek Riemer | Freelance (Starting with Google in July) | Developer / UI/UX / Accessibility | <ul><li>Accessible Math</li><li>Ext. Image Descriptions UI/UX</li><li>Interactives</li></ul> |
@@ -44,10 +42,8 @@
 | Bryan Garaventa | Level Access, Inc. | Developer / Accessibility / Standards | <ul><li>Accessible Repo</li></ul> |
 | Thaddeus Cambron | Macys / Penn State World Campus | Developer / UI/UX / Standards | <ul><li>Personalization</li><li>Accessible Repo</li><li></li></ul> |
 | Trenton Lawton | Macys | Developer | <ul><li>Personalization</li><li>AI/ML</li><li>SSML</li></ul>|
-
 | Guy Barker | Microsoft | Developer / Accessibility | <ul><li>Accessible Math</li></ul> |
 | Kartik Sawhney | Microsoft | Developer / Accessibility| <ul><li>AI/ML</li><li>Accessible Math</li><li>Wearables</li></ul> | Sujeeth Thirumalai | Microsoft | Developer | <ul>AI/ML</li><li>Accessible Math</li><li>Automated Remediation</li></ul> |
-
 | Andrew Ringler | MIT | Educator / Developer / UI/UX / Standards | <ul><li>AI/ML</li><li>Interactives</li><li>Home Devices</li></ul> |
 | Kelly Davis | Mozilla | Developer | <ul><li>AI/ML</li> <li>SSML</li><li>Home Devices</li></ul>|
 | Marina Vaserman | Open Mind School | Educator | <ul><li>Personalization</li><li>Wearables</li><li>Accessible Repo</li></ul> |
