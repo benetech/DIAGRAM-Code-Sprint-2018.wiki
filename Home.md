@@ -14,9 +14,9 @@
 * [[Interactives/Simulations]]
 * [[Multimodal tactile devices]]
 * [[Annotations]]
+* [[Improved Extended Image Description UX]]
 -------
 * [[Image packaging]]
-* [[Improved Extended Image Description UX]]
 * [[Speech Synthesis Markup Language (SSML)]]
 * [[Wearables]]
 * [[AI/Machine Learning/Natural Language Processing]]
