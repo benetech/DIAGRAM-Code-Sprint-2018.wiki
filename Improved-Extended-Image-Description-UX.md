@@ -12,7 +12,7 @@ Here is a [link to the enhanced UI Extended Image Descriptions project](https://
 
 
 # Project Members (Ideally 5)
-*  (Team Lead)
+* Sina Bahram (Team Lead)
 * 
 * 
 *
