@@ -24,13 +24,14 @@
 # Attendees
 | Name | Company / Affiliation | Role | Interested Projects |
 | ----- | -------------------- | ---- | ------------------- |  
-| Amaya Webster | Benetech | Organizer |  |
+| Joe Berentsen | Benetech | Organizer |  |
 | Anh Bui | Benetech | Organizer |  |
+| Ron Ellis | Benetech | Developer | <ul><li>AI/ML</li><li>Accessible Math</li><li>Auto-Remediation</li></ul> |
 | Charles LaPierre | Benetech | Organizer / Developer / Accessibility / Standards |   |
 | Clayton Lewis | Benetech / University of Colorado | Organizer / Developer / Accessibility |   |
 | Deanna McCusker | Benetech | UI / UX  | <ul><li>Accessible Math</li><li>Image Descritpions</li><li>Interactives</li></ul> |
-| Ron Ellis | Benetech | Developer | <ul><li>AI/ML</li><li>Accessible Math</li><li>Auto-Remediation</li></ul> |
 | Sue-Ann Ma | Benetech | Organizer |  |
+| Amaya Webster | Benetech | Organizer |  |
 | Rebecca Luttmer | American Printing House f/t Blind | Developer | <ul><li>accessibility math</li><li>automated remediation</li></ul> |
 | Ana Cristina Mendonsa-Garaventa | California Department of Rehabilitation | Domain Expert |<ul><li>Interactives</li><li>Home Devices</li><li>Wearables</li></ul> |
 | Shri Lakshmanan | De Anza College | Student | <ul><li>AI/ML</li><li>Accessible Math</li><li>Image Descritpions</li></ul>|
@@ -59,6 +60,7 @@
 | Travis Snyder | SFUSD | Educator / Domain Expert | <ul><li>Accessible Math</li><li>Accessible Math</li><li>Distraction Management</li></ul> |
 | Jingyi Li | Stanford University| Student | <ul><li>Code Repository</li><li>AI/ML</li><li>Tactiles</li></ul>|
 | Enamul Hoque Prince | Stanford University | | <ul><li>AI/ML</li><li>Accessible Math</li><li>Interactives</li> |
+| Dae Hyun Kim | Stanford University | Student / Developer | <ul><li>AI/ML</li><li>Natural Language</li><li>Accessible Math</li></ul> |
 | Alexa Siu | Stanford University | Student / UI/UX  | <ul><li>MultiModal Tactiles</li><li>Wearables</li></ul> |
 | Kevin Yang | Stanford University | Developer | <ul><li>AI/ML</li><li>SSML</li><li>Interactives</li></ul>|
 | Ann Gulley | University of Auburn at Montgomery - The Logan Project | Domain Expert/ Math | <ul><li>Accessible math</li></ul> |
