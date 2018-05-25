@@ -7,6 +7,7 @@
 # Code-Sprint Ideas
 * [[Accessible Code Repository]]
 * [[Math Editor]]
+* [[Math Generation Through Speech Input]]
 * [[Math Detective]] / [[Automated remediation/transcription of digital content]]
 * [[Mayan Number Counting]]
 * [[Personalization]]
