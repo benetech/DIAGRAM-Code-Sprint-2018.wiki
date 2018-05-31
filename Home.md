@@ -16,6 +16,7 @@
 * [[Multimodal tactile devices]]
 * [[Annotations]]
 * [[Improved Extended Image Description UX]]
+* [[Introduce AST navigation to Atom]]
 -------
 * [[Image packaging]]
 * [[Speech Synthesis Markup Language (SSML)]]
