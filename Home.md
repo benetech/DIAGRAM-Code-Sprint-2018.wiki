@@ -11,6 +11,7 @@
 * [[Math Detective]] / [[Automated remediation/transcription of digital content]]
 * [[Mayan Number Counting]]
 * [[Personalization]]
+* [[Distraction management tool]]
 * [[Home devices]]
 * [[Interactives/Simulations]]
 * [[Multimodal tactile devices]]
