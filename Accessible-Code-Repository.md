@@ -4,7 +4,8 @@ Assembling a collection of best practices examples for common interactions (may 
 
 See our current [Code Repository](https://benetech.github.io/Accessible-Interactives/) which is a work in progress for some of the areas we are thinking of and have already started building this out.
 
-# People Interested from Survey
+# People Interested 
+* Charles LaPierre
 * Bryan Garaventa
 * Marina Vaserman
 * Thaddeus Cambron
