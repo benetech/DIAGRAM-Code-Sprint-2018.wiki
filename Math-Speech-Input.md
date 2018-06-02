@@ -2,5 +2,6 @@
 
 # Project: Math Speech Input
 * Kelly Davis (Lead)
-* Neil Soiffer
+* Irfan Ali 
 * Sina Bahram
+* Neil Soiffer
