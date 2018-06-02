@@ -5,6 +5,6 @@ An inclusive digital scratchpad that allows learners with a variety of needs and
 * Neil Soiffer (Lead)
 * Arno Gourdol
 * Ann Gulley
-*
+* Irfan Ali 
 *
 
