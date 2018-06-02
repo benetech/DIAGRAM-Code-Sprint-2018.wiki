@@ -16,10 +16,3 @@
 * Thaddeus Cambron
 * Wayne Dick
 
-
-# Project Members (Ideally 5)
-* Thaddeus Cambron (Team Lead)
-* 
-* 
-*
-*
