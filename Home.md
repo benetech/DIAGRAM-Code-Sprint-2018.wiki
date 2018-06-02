@@ -6,7 +6,7 @@
 
 # Code-Sprint Ideas
 * [[Accessible Code Repository]]
-* [[Math Editor]]
+* [[Mathshare]]
 * [[Math Detective]] 
 * [[Math Speech Input]]
 * [[Annotations]]
