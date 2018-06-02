@@ -1,14 +1,10 @@
 # Background Information
-
-1. Is Math on this Page.
-2. determine bounding box of math on this page if true
-3. Then image based content of bounding box then run through OCR
-4. Return machine readable representation of said mathematics from step 3.
-5. figure out best way to associate #4 with the original content and use existing best practices to present to user
-
+Build a transcription workflow that leverages machine learning and OCR to automatically identify math equations, transcribe them, and replace images in textbooks with semantic math. This project is being explored as a pilot using 5 textbooks found in the Bookshare collection.
 
 # Project: Math Detective
 * Ron Ellis (Lead)
-* Miguel Juarez (?)
-* Shane Lian (?)
+* Miguel Juarez
+* Sujeeth Thirumalai
+* Shane Lian
+* Kartik Sawhney
 *
