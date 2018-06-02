@@ -8,12 +8,4 @@ Here is a [link to the enhanced UI Extended Image Descriptions project](https://
 # People Interested from Survey
 * Derek Riemer 
 * Wayne Dick
-
-
-
-# Project Members (Ideally 5)
-* Sina Bahram (Team Lead)
-* 
-* 
-*
-*
+* Sina Bahram
