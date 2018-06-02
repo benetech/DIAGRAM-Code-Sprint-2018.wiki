@@ -6,7 +6,7 @@
 
 # Code-Sprint Ideas
 * [[Accessible Code Repository]]
-* [[Mathshare]]
+* [[Mathshare (a.k.a., Benetech Math Editor)]]
 * [[Math Detective]] 
 * [[Math Speech Input]]
 * [[Annotations]]
