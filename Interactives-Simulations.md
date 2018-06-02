@@ -13,16 +13,11 @@
     * Large number of drop targets [Area Builder](https://phet.colorado.edu/sims/html/area-builder/latest/area-builder_en.html). 
 
 
- 
 
 # People Interested from Survey
 * Darren Guinness
 * Derek Riemer
 * Jesse Beach
+* Michael Kauzmann
+* 
 
-# Project Members (Ideally 5)
-* Michael Kauzmann (Team Lead)
-* 
-* 
-*
-*
