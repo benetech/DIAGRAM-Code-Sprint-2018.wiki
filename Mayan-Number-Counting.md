@@ -7,7 +7,7 @@ The game framework would present (say) 15 buttons near the bottom of the screen,
 
 The time cutoff should be managed so as to make the game “self levelling”. That is, at the start of play the cutoff would be generous; as the player accumulates points the cutoff is reduced, so that the player has to respond more and more quickly and accurately, helping them to automate the determination of the quantity represented in the cell. If the player makes many errors with a shorter cutoff, the time would be lengthened again, until speed and accuracy improves, and so on.
 
-Various gamifications can be introduced into the scoring, such as a special display shown when particular point totals are reached. To enhance the partial reinforcement effect, one could introduce a Joker cell that can’t be matched, and sometimes causes a loss of points as a point threshold approaches (There’s a lot of evidence that interrupted progress towards a goal is more engaging than steady progress. The partial reinforcement effect is the technical name for the phenomenon that gambling is more addictive if one wins only some of the time than if one wins all the time.
+Various gamefications can be introduced into the scoring, such as a special display shown when particular point totals are reached. To enhance the partial reinforcement effect, one could introduce a Joker cell that can’t be matched, and sometimes causes a loss of points as a point threshold approaches (There’s a lot of evidence that interrupted progress towards a goal is more engaging than steady progress. The partial reinforcement effect is the technical name for the phenomenon that gambling is more addictive if one wins only some of the time than if one wins all the time.
 
 # Project: Mayan Numbers
 * Clayton Lewis
