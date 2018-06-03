@@ -5,3 +5,17 @@ We will attempt to build an Atom/Nuclide package that provides keyboard navigati
 * Facebook's Nuclide Documentation: https://github.com/facebook/nuclide
 * bootstrapworld/codemirror-blocks: https://github.com/bootstrapworld/codemirror-blocks
 * bootstrapworld/blocks: https://github.com/bootstrapworld/blocks
+
+
+additional helpful links/resources:
+* Presentation at CS4All (video): https://washington.zoom.us/recording/play/7PosNQU6c9EkHDY8sDQuf-VbZOXshHqRAZT0kXMOGtXvNM5SpJUrP6g_nk-ITcO8
+* WeScheme: https://www.wescheme.org/
+* Vint's CACM article on it: https://cacm.acm.org/magazines/2018/4/226379-the-sound-of-programming/fulltext
+* 4-part post on specifics:
+** UI: http://www.bootstrapworld.org/blog/accessibility/User-Interface-REPL.shtml
+** images: http://www.bootstrapworld.org/blog/accessibility/Describing-Images-Screenreaders.shtml
+** writing Code: http://www.bootstrapworld.org/blog/accessibility/Text-Navigation.shtml
+** user Testing: http://www.bootstrapworld.org/blog/accessibility/User-Testing.shtml
+* code: https://github.com/bootstrapworld/codemirror-blocks
+
+
