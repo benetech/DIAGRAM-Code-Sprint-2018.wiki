@@ -1,5 +1,7 @@
 # Description: 
-We will attempt to build an Atom/Nuclide package that provides keyboard navigation shortcuts to traverse code in the editor based on the codemirror-blocks Abstract Syntax Tree. The following resources will be necessary for this project:
+We will attempt to build an Atom/Nuclide package that provides keyboard navigation shortcuts to traverse code in the editor based on the codemirror-blocks Abstract Syntax Tree. This is a first step in preparing the Atom/Nuclide code editor for integration with assistive technology (like a screen reader) access methods.
+
+The following resources will be necessary for this project:
 
 * Atom Nuclide Package: https://atom.io/packages/nuclide 
 * Facebook's Nuclide Documentation: https://github.com/facebook/nuclide
