@@ -13,7 +13,7 @@
 * [[Interactives/Simulations]]
 * [[Personalization]]
 * [[Distraction management tool]]
-* [[Introduce AST navigation to Atom]]
+* [[Code Block navigation in Atom/Nuclide]]
 * [[Improved Extended Image Description UX]]
 * [[Automated remediation/transcription of digital content]]
 * [[Mayan Number Counting]]
