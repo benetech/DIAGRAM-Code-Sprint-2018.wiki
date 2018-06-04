@@ -21,9 +21,9 @@ Lead: Beth Powell
 
 Beth will run through a scenario showing examples of assessments, questions, and answers would be involved. Here are some screen shots from the scenario. At upper left there's a summary of the answers entered so far; in the middle there's a sample of student work that a teacher might be answering the questions from.
 
-![decision tree example page](https://benetech.box.com/s/j2l8byxxjhrteet1yevhzwpumwhgg2im)
+[decision tree example page](https://benetech.box.com/s/j2l8byxxjhrteet1yevhzwpumwhgg2im)
 
-![decision tree example page](https://benetech.box.com/s/0gy7l6ix7vb3dqyijuxr07hp7la44r9h)
+[decision tree example page](https://benetech.box.com/s/0gy7l6ix7vb3dqyijuxr07hp7la44r9h)
 
 
  
