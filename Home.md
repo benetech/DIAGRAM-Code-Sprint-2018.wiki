@@ -31,6 +31,7 @@
 * [[Speech Synthesis Markup Language (SSML)]]
 * [[Wearables]]
 * [[AI/Machine Learning/Natural Language Processing]]
+* [[Multimodal Tactile Devices]]
 
 # Attendees
 | Name | Company / Affiliation | Role | Interested Projects |
