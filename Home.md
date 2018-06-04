@@ -4,20 +4,27 @@
 * Location: [Microsoft Conference Center](https://www.google.com/maps/place/1020+Enterprise+Way,+Sunnyvale,+CA+94089/@37.4039494,-122.0358914,18.24z/data=!4m5!3m4!1s0x808fb7a6f9657325:0xcbb314062d84addb!8m2!3d37.4040033!4d-122.0349554), 1020 Enterprise Way Sunnyvale, California 94085
 * carpool slack channel (coming soon!)
 
+# Pitch Template (3 minutes each): 
+* What’s the problem? 
+* Who will it help (target end-user/disability)?
+* How far along is the project (share what already exists: related projects, prior development, available data, etc.)? 
+* What skills & expertise would you like to recruit for this project?
+
 # Code-Sprint Ideas
-* [[Accessible Code Repository]]
+* [[Accessible Code Repository (including improved extended Image Description UX)]]
 * [[Mathshare (a.k.a., Benetech Math Editor)]]
 * [[Math Detective]] 
 * [[Math Speech Input]]
 * [[Annotations]]
 * [[Interactives/Simulations]]
 * [[Personalization]]
-* [[Distraction management tool]]
+* [[Distraction Management Tool]]
 * [[Code Block navigation in Atom/Nuclide]]
 * [[Improved Extended Image Description UX]]
-* [[Automated remediation/transcription of digital content]]
+* [[Automated descriptions for charts/graphs]]
 * [[Mayan Number Counting]]
-* [[Multimodal tactile devices]]
+* [[Math Decision Tree]]
+* [[Stack Calculator]]
 -------
 * [[Home devices]]
 * [[Image packaging]]
