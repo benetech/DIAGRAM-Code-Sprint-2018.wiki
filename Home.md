@@ -20,7 +20,6 @@
 * [[Personalization]]
 * [[Distraction Management Tool]]
 * [[Code Block navigation in Atom/Nuclide]]
-* [[Improved Extended Image Description UX]]
 * [[Automated descriptions for charts/graphs]]
 * [[Mayan Number Counting]]
 * [[Math Decision Tree]]
