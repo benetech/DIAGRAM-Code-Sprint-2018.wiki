@@ -19,11 +19,11 @@ create a version of the decision tree system in which the leaves are parts of an
 
 Lead: Beth Powell
 
-Beth will run through a scenario showing examples of assessments, questions, and answers would be involved. Here are some screen shots from the scenario. At upper left there's a summary of the answers entered so far; in the middle there's a sample of student work that a teacher might be answering the questions from.
+Beth will run through a scenario showing examples of assessments, questions, and answers would be involved. Here are some screen shots from the scenario. In the first sample, at upper left there's a summary of the answers entered so far; in the middle there's a sample of student work that a teacher might be answering the questions from. The second sample is a leaf, showing the kind of activity a student might be assigned, given particular answers to the assessment questions
 
-[decision tree example page](https://benetech.box.com/s/j2l8byxxjhrteet1yevhzwpumwhgg2im)
+![decision tree example page](https://benetech.box.com/s/j2l8byxxjhrteet1yevhzwpumwhgg2im)
 
-[decision tree example page](https://benetech.box.com/s/0gy7l6ix7vb3dqyijuxr07hp7la44r9h)
+![decision tree example page](https://benetech.box.com/s/0gy7l6ix7vb3dqyijuxr07hp7la44r9h)
 
 
  
