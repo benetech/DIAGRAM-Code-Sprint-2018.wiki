@@ -9,6 +9,8 @@ The time cutoff should be managed so as to make the game “self levelling”. T
 
 Various gamefications can be introduced into the scoring, such as a special display shown when particular point totals are reached. To enhance the partial reinforcement effect, one could introduce a Joker cell that can’t be matched, and sometimes causes a loss of points as a point threshold approaches (There’s a lot of evidence that interrupted progress towards a goal is more engaging than steady progress. The partial reinforcement effect is the technical name for the phenomenon that gambling is more addictive if one wins only some of the time than if one wins all the time.
 
+Link to code for Mayan Numbers memory matching game... some elements could be of use: [http://claytonhalllewis.github.io/mayagame/](http://claytonhalllewis.github.io/mayagame/)
+
 # Project: Mayan Numbers
 * Clayton Lewis
 * Beth Powell
