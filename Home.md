@@ -26,6 +26,7 @@
 * [[Math Decision Tree]]
 * [[Stack Calculator]]
 -------
+(These projects don't have leads and may not make the cut)
 * [[Home devices]]
 * [[Image packaging]]
 * [[Speech Synthesis Markup Language (SSML)]]
