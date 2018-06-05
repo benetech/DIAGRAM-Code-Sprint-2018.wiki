@@ -24,6 +24,7 @@
 * [[Mayan Number Counting]]
 * [[Math Decision Tree]]
 * [[Stack Calculator]]
+* [[Simplification & multimodal interactions with websites]]
 -------
 (These projects don't have leads and may not make the cut)
 * [[Home devices]]
