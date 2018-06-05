@@ -1,3 +1,7 @@
+# GitHub Repo & Slack for Code Sprint
+* [Link to the GitHub Repo](https://github.com/diagram-codesprint/2018-code-block-navigation-in-atom-nuclide) 
+* [Link to Slack Channel](https://join.slack.com/t/diagram2018codesprint/shared_invite/enQtMzc1NDkyNzcxNDczLThkZjIyZWMyMWRlYjI5MTlkNTc5MDllYjMwYTFiYzBhMjQ5NjRhY2MyYjdkZWI2NjRiZmY2NTM2ZTgyOWNlYzU)
+
 # Description: 
 We will attempt to build an Atom/Nuclide package that provides keyboard navigation shortcuts to traverse code in the editor based on the codemirror-blocks Abstract Syntax Tree. This is a first step in preparing the Atom/Nuclide code editor for integration with assistive technology (like a screen reader) access methods.
 
