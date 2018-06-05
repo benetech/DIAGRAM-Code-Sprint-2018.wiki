@@ -1,4 +1,4 @@
-# Background: 
+## Background: 
 * **Challenge:** This will be a need-finding and brainstorming session to dive into web navigation inaccessibility: 
 * **Audience:** The focus will be on interactions that are inaccessible to students and the best way to make them accessible for various communities (e.g., blind and visually impaired, cognitive disabilities) 
 * **Prior Work:** This project builds upon an initial proof-of-concept project using a chatbot interface to declutter complex web pages and facilitate course selection
@@ -6,6 +6,6 @@
 ** simplifying educational websites into bite-size linear flows 
 ** interacting with websites using voice
 
-Project Team: 
+## Project Team: 
 * Kevin Yang (Lead)
 *
