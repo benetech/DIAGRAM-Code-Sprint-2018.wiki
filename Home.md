@@ -13,8 +13,8 @@
 
 # Code-Sprint Ideas
 * [[Accessible Code Repository (including improved extended Image Description UX)]]
-* [[Automated descriptions for charts/graphs]]
 * [[Annotations]]
+* [[Automated descriptions for charts/graphs]]
 * [[Code Block navigation in Atom/Nuclide]]
 * [[Distraction Management Tool]]
 * [[Interactives/Simulations]]
