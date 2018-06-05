@@ -5,3 +5,7 @@
 * **Help Wanted:** We hope to work with end-users and educators representing various disabilities (e.g., BVI, cognitive) to single out a few really important and currently inaccessible tasks on the internet requiring improved accessibility. Possible solutions include: 
 ** simplifying educational websites into bite-size linear flows 
 ** interacting with websites using voice
+
+Project Team: 
+* Kevin Yang (Lead)
+*
