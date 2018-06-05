@@ -13,5 +13,5 @@
 * What portions of these personalization tasks are subject to automation
 
 ## Project Team
-* Thaddeus Cambron
+* Thaddeus Cambron (Lead)
 * Trenton Lawton
