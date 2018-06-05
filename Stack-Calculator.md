@@ -1,5 +1,5 @@
 # Background Information
 
-Project Team: 
+## Project Team: 
 * Phil Weaver (Lead)
 *
