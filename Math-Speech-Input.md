@@ -4,5 +4,5 @@ Create a language model for mathematics to facilitate speech input of math. Outp
 # Project: Math Speech Input
 * Kelly Davis (Lead)
 * Rory Soiffer 
-* Sina Bahram
-* Neil Soiffer
+* Sina Bahram (multiple projects)
+* Neil Soiffer (multiple projects)
