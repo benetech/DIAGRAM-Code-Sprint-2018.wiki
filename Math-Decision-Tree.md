@@ -1,3 +1,8 @@
+# GitHub Repo & Slack for Code Sprint
+* [Link to the GitHub Repo](https://github.com/diagram-codesprint/2018-math-decision-tree) 
+* [Link to Slack Channel](https://join.slack.com/t/diagram2018codesprint/shared_invite/enQtMzc1NDkyNzcxNDczLThkZjIyZWMyMWRlYjI5MTlkNTc5MDllYjMwYTFiYzBhMjQ5NjRhY2MyYjdkZWI2NjRiZmY2NTM2ZTgyOWNlYzU)
+
+# Background
 Create a system for creating and editing decision trees for managing instruction for learners with learning differences
  
 in the simplest form, the non-leaf nodes of the tree are yes-no questions about the learner's capabilities, and the leaf nodes are references to instructional activities
@@ -27,5 +32,4 @@ Beth will run through a scenario showing examples of assessments, questions, and
 * Beth Powell (Lead)
 * Jennifer Larson Simmons
 * Bella Simmons
-
 
