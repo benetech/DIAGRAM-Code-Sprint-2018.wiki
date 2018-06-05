@@ -11,6 +11,6 @@ Various gamefications can be introduced into the scoring, such as a special disp
 
 Link to code for Mayan Numbers memory matching game... some elements could be of use: [http://claytonhalllewis.github.io/mayagame/](http://claytonhalllewis.github.io/mayagame/)
 
-# Project: Mayan Numbers
+## Project: Mayan Numbers
 * Clayton Lewis (Lead)
 * Beth Powell (multiple projects)
