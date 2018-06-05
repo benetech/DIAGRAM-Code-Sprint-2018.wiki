@@ -10,7 +10,7 @@ Here is a [link to the enhanced UI Extended Image Descriptions project](https://
 * [MCA ChicAgo](http://www.mcachicago.org)
 
 
-# People Interested 
+## Project Team:
 * Charles LaPierre (Lead)
 * Bryan Garaventa
 * Wayne Dick
