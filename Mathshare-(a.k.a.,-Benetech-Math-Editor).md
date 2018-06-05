@@ -7,5 +7,5 @@ An inclusive digital scratchpad that allows learners with a variety of needs and
 * Arno Gourdol
 * Ann Gulley
 * Irfan Ali 
-*
+* Deanna McCusker
 
