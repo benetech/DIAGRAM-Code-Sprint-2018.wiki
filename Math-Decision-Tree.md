@@ -17,7 +17,7 @@ this might be done by associating a question about the test result with each que
  
 create a version of the decision tree system in which the leaves are parts of an IEP
 
-Project Team: 
+## Project Team: 
 * Beth Powell (Lead)
 * Jennifer Larson Simmons
 * Bella Simmons
