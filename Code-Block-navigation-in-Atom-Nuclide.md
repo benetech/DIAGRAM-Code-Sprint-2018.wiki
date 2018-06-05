@@ -19,4 +19,6 @@ additional helpful links/resources:
 ** user Testing: http://www.bootstrapworld.org/blog/accessibility/User-Testing.shtml
 * code: https://github.com/bootstrapworld/codemirror-blocks
 
-
+Project Team: 
+* Jesse Beach (Lead)
+* Sina Bahram (multiple projects)
