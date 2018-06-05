@@ -1,9 +1,7 @@
 # Background Information
 * Phet Interaction Simulations, https://phet.colorado.edu/
 
-
 # Possible Projects
-
 * Smoothing function for draggable items. Create a function that can take in array of xy coordinates and return an array of xy coords smoothened to a coherent path. As a simplification, think of it as the smoothing of a curve; the first path is a person moving a mouse and then we "untangle" the movements to produce the user's "intention." Maybe using Kalman filtering? Then possibly plug this into PhET Simulation scaffolding to see it in action.
 * Drag and Drop where path matters. Perhaps it's its own topic, and maybe an expansion on the bullet above. Can we make a smoothing curve accurate enough to effect the intentional path, not just destination. To dodge "bad" areas on the way to the end target of the drag, or to follow a specific path.
 * Making IOS 11 multi-item Drag and drop sessions for the Web (Changes in ARIA for Drag and Drop) consider best practices.
@@ -15,14 +13,10 @@
 * Large number of drop targets [Area Builder](https://phet.colorado.edu/sims/html/area-builder/latest/area-builder_en.html).
 
 # Set Up
-
 Depending on what project we decide on, setting up a PhET development environment may be important to the work. Please see the ["Getting Started"](https://docs.google.com/document/d/1Ys1EiwnqQGYuzGOcQSr4uXDes35mF1v1XhMZIl10nk8/edit#) section for your OS here to get set up with the initial github repos.
 Next, clone the [diagram demo PhET sim located here](https://github.com/phetsims/diagram-demo/), with [git clone . This sim will serve a barebones PhET architecture that we can expand on with out code.
 Clone one more dependency that is needed for this demo: [git clone of twixt](https://github.com/phetsims/twixt.git).
 
-# People Interested from Survey
-* Darren Guinness
-* Derek Riemer
-* Jesse Beach
-* Michael Kauzmann
-* 
+# Project Team:
+* Michael Kauzmann (Lead)
+ 
