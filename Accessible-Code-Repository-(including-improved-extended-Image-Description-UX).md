@@ -11,9 +11,8 @@ Here is a [link to the enhanced UI Extended Image Descriptions project](https://
 
 
 # People Interested 
-* Charles LaPierre
+* Charles LaPierre (Lead)
 * Bryan Garaventa
-* Marina Vaserman
-* Thaddeus Cambron
 * Wayne Dick
+* Evan Yamanishi
 
