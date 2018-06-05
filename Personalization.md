@@ -8,11 +8,7 @@
 * How can these personalizations be shared across community to maximize utility
 * What portions of these personalization tasks are subject to automation
 
-
-# People Interested from Survey
-* Kesavan Kushalnagar
-* Marina Vaserman
-* Shirli
+## Project Team
 * Thaddeus Cambron
-* Wayne Dick
+* Trenton Lawton
 
