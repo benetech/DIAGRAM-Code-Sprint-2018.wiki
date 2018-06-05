@@ -4,7 +4,7 @@
 # Background Information
 
 ## Accessible Code Samples
-Assembling a collection of best practices examples for common interactions (may of which already exist and need to be collated in a central place) (e.g., fluid, what sock, W3C Authoring Practices, synchronized text-to-speech highlighting, carousels, page settings, date picker, etc.)
+Assembling a collection of best practices examples for common interactions (may of which already exist and need to be collated in a central place) E.g., fluid, what sock, W3C Authoring Practices, synchronized text-to-speech highlighting, carousels (photo wheel), page settings, date picker, Options AT bar for web pages (Contrast, FontSize, GrayScale, etc.), eye gauzing selection and rotation of carousels/wheels etc. 
 
 See our current [Code Repository](https://benetech.github.io/Accessible-Interactives/) which is a work in progress for some of the areas we are thinking of and have already started building this out.
 
