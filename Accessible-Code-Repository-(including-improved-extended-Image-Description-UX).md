@@ -1,3 +1,6 @@
+# GitHub Repository for Code Sprint
+[Link is the GitHubRepo](https://github.com/diagram-codesprint/2018-a11y-code-samples) 
+
 # Background Information
 
 Assembling a collection of best practices examples for common interactions (may of which already exist and need to be collated in a central place) (e.g., fluid, what sock, W3C Authoring Practices, synchronized text-to-speech highlighting, carousels, page settings, date picker, etc.)
@@ -15,4 +18,3 @@ Here is a [link to the enhanced UI Extended Image Descriptions project](https://
 * Bryan Garaventa
 * Wayne Dick
 * Evan Yamanishi
-
