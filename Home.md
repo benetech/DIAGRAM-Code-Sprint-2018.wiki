@@ -13,19 +13,19 @@
 
 # Code-Sprint Ideas
 * [[Accessible Code Repository (including improved extended Image Description UX)]]
-* [[Mathshare (a.k.a., Benetech Math Editor)]]
+* [[Automated descriptions for charts/graphs]]
+* [[Annotations]]
+* [[Code Block navigation in Atom/Nuclide]]
+* [[Distraction Management Tool]]
+* [[Interactives/Simulations]]
+* [[Math Decision Tree]]
 * [[Math Detective]] 
 * [[Math Speech Input]]
-* [[Annotations]]
-* [[Interactives/Simulations]]
-* [[Personalization]]
-* [[Distraction Management Tool]]
-* [[Code Block navigation in Atom/Nuclide]]
-* [[Automated descriptions for charts/graphs]]
+* [[Mathshare (a.k.a., Benetech Math Editor)]]
 * [[Mayan Number Counting]]
-* [[Math Decision Tree]]
-* [[Stack Calculator]]
+* [[Personalization]]
 * [[Simplification and multi-modal interactions with websites]]
+* [[Stack Calculator]]
 -------
 (These projects don't have leads and may not make the cut)
 * [[Home devices]]
