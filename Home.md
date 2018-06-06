@@ -59,6 +59,7 @@
 | Derek Riemer | Freelance (Starting with Google in July) | Developer / UI/UX / Accessibility | <ul><li>Accessible Math</li><li>Ext. Image Descriptions UI/UX</li><li>Interactives</li></ul> |
 | Bruce Walker | Georgia Tech | UI/UX / Accessibility / Researcher | <ul><li>Accessible Math</li><li>Home Devices</li><li>Wearables</li></ul> |
 | Phil Weaver | Google | Developer / Accessibility | <ul><li>Accessible Math</li><li>Home Devices</li><li>Wearables</li></ul> |
+| Joe Polizzotto | High Tech Center Training Unit | Accessibility | <ul><li>Accessible Math</li></ul> |
 | Alan Harnum | Inclusive Design Research Centre, OCAD University | developer | <ul><li>Homework, focus and study timers</li></ul> |
 | Pranathi Mylavarapu | Intuit | Developer / UI/UX | <ul><li>Extended Image Description UX</li><li>multimodal tactiles</li><li>Wearables</li></ul> |
 | Sagar Barbhaya | Intuit | Developer / UI/UX / Accessibility | <ul><li>Extended Image Description UX</li><li>Home Devices</li><li>Accessible Code Repo</li></ul> |
@@ -84,7 +85,7 @@
 | Volker Sorge | Progressive Accessibility Solutions | Educator /  Developer / Accessibility | <ul><li>Accessible Math</li><li>SSML</li><li>Multimodal Tactiles</li></ul> |
 | Kesavan Kushalnagar | RIT | Developer | <ul><li>AI/ML</li><li>Personalization</li><li>Home Devices</li></ul> |
 | Austin Wood | Self | Developer | <ul><li>Accessible Code Repo</li></ul> |
-| Wayne Dick | Self | Educator / Developer / Accessibility / Standards| <ul><li>Personalization</li><li>Ext Description UI/UX</li><li>Accessible Repo</li></ul> |
+| Wayne Dick | Self | Educator / Developer / Accessibility / Standards| <ul><li>Personalization</li><li>Ext Description UI/UX</li><li>Accessible Code Repo </li></ul> |
 | Cheng Li | SFSU | Developer | <ul><li>AI/ML</li><li>Interactives/Simulations</li><li>Home Devices</li></ul> |
 | Travis Snyder | SFUSD | Educator / Domain Expert | <ul><li>Accessible Math</li><li>Accessible Math</li><li>Distraction Management</li></ul> |
 | Alexa Siu | Stanford University | Student / Developer / UI/UX | <ul><li>MultiModal Tactiles</li><li>Wearables</li></ul> |
@@ -99,6 +100,5 @@
 | Darren Guinness | Univ of Colorado Boulder | Student / Developer | <ul><li>Accessible Math</li><li>Interactives</li><li>Multimodal interactives</li></ul> |
 | Rory Soiffer | University of Washington | Developer | <ul><li>AI/ML</li><li>Accessible Math</li></ul> |
 | Shane Lian | Univ of WI-Madison AVIATR Lab | Developer | <ul><li>Auto-transcript</li><li>Annotations</li><li>Wearables</li></ul> |
-| Corrine Mueller| Vital Education | Chemistry | <ul><li>AI/ML</li><li>Accessible Math</li><li>Mutimodal Tactiles</li></ul> |
 | Evan Yamanishi | W. W. Norton & Company | Publisher / Developer / UI/UX / Accessibility / Standards |<ul><li>AI/ML</li><li>Auto-Remediation</li><li>Annotations</li></ul> |
 | Mateus Teixeira | W. W. Norton & Company | Publisher / Developer / Production / Standards | <ul><li>AI/ML</li><li> Accessible Math</li><li>Auto-Remediation</li></ul>  |
