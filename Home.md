@@ -13,6 +13,7 @@
 
 # Code-Sprint Ideas
 * [[Accessible Code Repository (including improved extended Image Description UX)]]
+* [[Accessibility Lightweight  Options Framework]]
 * [[Annotations]]
 * [[Automated descriptions for charts/graphs]]
 * [[Code Block navigation in Atom/Nuclide]]
