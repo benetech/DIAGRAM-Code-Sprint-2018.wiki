@@ -8,3 +8,6 @@
 # Project Members
 * Alan Harnum (Team Lead)
 
+# Links
+* [Background on the Fluid Project's User Interface Options](https://wiki.fluidproject.org/pages/viewpage.action?pageId=29959408)
+* ["Adjustr", a quick prototype of this idea in CodePen](https://codepen.io/waharnum/pen/YvWBja)
