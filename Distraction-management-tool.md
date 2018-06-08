@@ -38,7 +38,7 @@ Realistically:
 choose 2 leading concepts
 storyboard one
 identify a plausible technology architecture
-generate a product backlog (a distraction management tool itself)
+generate a `product backlog - distraction management` (a distraction management tool itself)
 Identify and contact 2 individuals or organizations who can potentially keep this alive past Sunday
 
 So we're looking for:
