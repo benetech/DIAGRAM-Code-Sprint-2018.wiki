@@ -4,10 +4,16 @@
 * [Link to Slack Channel](https://join.slack.com/t/diagram2018codesprint/shared_invite/enQtMzc1NDkyNzcxNDczLThkZjIyZWMyMWRlYjI5MTlkNTc5MDllYjMwYTFiYzBhMjQ5NjRhY2MyYjdkZWI2NjRiZmY2NTM2ZTgyOWNlYzU)
 
 
-# Background Information
-
 ## Accessible Code Samples
 Assembling a collection of best practices examples for common interactions (may of which already exist and need to be collated in a central place) E.g., fluid, what sock, W3C Authoring Practices, synchronized text-to-speech highlighting, carousels (photo wheel), page settings, date picker, Options AT bar for web pages (Contrast, FontSize, GrayScale, etc.), eye gauzing selection and rotation of carousels/wheels etc. 
+
+### Drag and Drop
+* [link Drag and Drop web application](http://razvojni-server.com.hr/drag-and-drop/)
+* [Video that demonstrates what can be done with Drag and Drop](http://razvojni-server.com.hr/drag-and-drop/drag-and-drop-web.mp4)
+
+### Word/Phrases to Images
+* [link Drag and Drop web application](http://razvojni-server.com.hr/word-phrase-to-images/)
+* [Video that demonstrates what can be done with Drag and Drop](http://razvojni-server.com.hr/word-phrase-to-images/wp2i-web.mp4)
 
 See our current [Code Repository](https://benetech.github.io/Accessible-Interactives/) which is a work in progress for some of the areas we are thinking of and have already started building this out.
 
