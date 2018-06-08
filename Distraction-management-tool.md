@@ -2,6 +2,54 @@
 * [Link to the GitHub Repo](https://github.com/diagram-codesprint/2018-distraction-mgt-tool) 
 * [Link to Slack Channel](https://join.slack.com/t/diagram2018codesprint/shared_invite/enQtMzc1NDkyNzcxNDczLThkZjIyZWMyMWRlYjI5MTlkNTc5MDllYjMwYTFiYzBhMjQ5NjRhY2MyYjdkZWI2NjRiZmY2NTM2ZTgyOWNlYzU)
 
+# Proposal (talking points)
+
+Who is distracted?
+
+The literature describes the problem...
+
+And relevance to STEM/STEAM (Travis)
+
+There are few (?) tech solutions for learners
+For decades the solution was Try Harder, or incarceration
+Medication
+Teaching mindfulness is good, and apps have proliferated, but still the problem is located at the individual
+What if we can relocate the problem to the environment?
+Make way to harness curiosity and creative problem solving
+
+So far we have
+- gathered tech examples
+- reviewed academic literature
+- gathered statistics
+- gathered expert first hand observations (Travis schools; Mitchell support group)
+
+Our vision is a personalized distraction interceptor
+Which can transcode a cluttered science classroom into a calm one
+
+Working rapidly backward from the vision:
+
+- An open source suite of tools, with applications in and out of the classroom
+- Pilot programs
+- A funded project to build and iterate it
+- Copyleft protection of the IP against commercial monopoly
+- A realistic demo to start user research
+- An organization that can help us maintain focus on these goals
+
+It's currently at a concept stage. Our goals this weekend:
+Realistically:
+choose 2 leading concepts
+storyboard one
+identify a plausible technology architecture
+generate a product backlog (a distraction management tool itself)
+
+So we're looking for:
+- an artist in whatever medium to help us make rapid sketches for the storyboards
+- anyone with domain expertise in
+-- human factors: ADHD, attention, memory, coaching
+-- design patterns: gamification, personalization for CogA, notifications, unified messaging
+-- technical architecture: federation, IoT
+- "adult in the room" to manage us
+
 # Background Information
 
 # Project Team: 
