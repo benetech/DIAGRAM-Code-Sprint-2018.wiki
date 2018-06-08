@@ -9,11 +9,11 @@ Assembling a collection of best practices examples for common interactions (may 
 
 ### Drag and Drop
 * [link Drag and Drop web application](http://razvojni-server.com.hr/drag-and-drop/)
-* [Video that demonstrates what can be done with Drag and Drop](http://razvojni-server.com.hr/drag-and-drop/drag-and-drop-web.mp4)
+* [Video that demonstrates what can be done with Drag and Drop (not captioned/described)](http://razvojni-server.com.hr/drag-and-drop/drag-and-drop-web.mp4)
 
 ### Word/Phrases to Images
-* [link Drag and Drop web application](http://razvojni-server.com.hr/word-phrase-to-images/)
-* [Video that demonstrates what can be done with Drag and Drop](http://razvojni-server.com.hr/word-phrase-to-images/wp2i-web.mp4)
+* [link words to images example](http://razvojni-server.com.hr/word-phrase-to-images/)
+* [Video that demonstrates this working (Non captioned)](http://razvojni-server.com.hr/word-phrase-to-images/wp2i-web.mp4)
 
 See our current [Code Repository](https://benetech.github.io/Accessible-Interactives/) which is a work in progress for some of the areas we are thinking of and have already started building this out.
 
