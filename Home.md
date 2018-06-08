@@ -24,7 +24,7 @@
 * [[Math Speech Input]]
 * [[Mathshare (a.k.a., Benetech Math Editor)]]
 * [[Mayan Number Counting]]
-* [[Native Read Aloud tool for Math]]
+* [[Math Karaoke]]
 * [[Personalization]]
 * [[Simplification and multi-modal interactions with websites]]
 * [[Stack Calculator]]
