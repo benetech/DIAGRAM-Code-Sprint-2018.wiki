@@ -12,8 +12,10 @@ This would also be an opportunity to experiment with higher quality text-to-spee
 
 At the end of the project, we will have authored some simple content (tutorial on solving quadratic equations?) that will be easier for dyslexic students to access.
 
-# What's already there
+# Work In Progress
 MathLive is a Javascript library providing editable math equations (used by Benetech MathShare). It already has some text to speech abilities, but it could be enhanced to provide higher quality speech using a neural-net based speech synthesizer such as the one from Amazon, as well as synchronized highlighting.
+
+There's a basic example of [karaoke style reading](http://mathlive.io/0.25a/examples/speech/) with [source code](https://github.com/arnog/mathlive/tree/master/examples/speech).
 
 # Team
 * Arno Gourdol (Lead, dev)
