@@ -1,5 +1,6 @@
 # Logistics
 * 2018 DIAGRAM Code Sprint
+* [Logistics Word Document](https://benetech.box.com/s/ju0qmuyevkaf03djjt6xsxqsyey7p24h)
 * Dates: June 9th-10th (Saturday & Sunday), approximately 9AM-6PM each day 
 * Location: [Microsoft Conference Center](https://www.google.com/maps/place/1020+Enterprise+Way,+Sunnyvale,+CA+94089/@37.4039494,-122.0358914,18.24z/data=!4m5!3m4!1s0x808fb7a6f9657325:0xcbb314062d84addb!8m2!3d37.4040033!4d-122.0349554), 1020 Enterprise Way Sunnyvale, California 94085
 * [Slack Channel Invite](https://join.slack.com/t/diagram2018codesprint/shared_invite/enQtMzc1NDkyNzcxNDczLThkZjIyZWMyMWRlYjI5MTlkNTc5MDllYjMwYTFiYzBhMjQ5NjRhY2MyYjdkZWI2NjRiZmY2NTM2ZTgyOWNlYzU)
