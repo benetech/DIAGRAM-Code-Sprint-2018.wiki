@@ -29,9 +29,7 @@ Which can transcode a cluttered science classroom into a calm one
 Working rapidly backward from the vision:
 
 - An open source suite of tools, with applications in and out of the classroom
-- Pilot programs
-- A funded project to build and iterate it
-- Copyleft protection of the IP against commercial monopoly
+- A funded project to build and iterate it through pilot programs
 - A realistic demo to start user research
 - An organization that can help us maintain focus on these goals
 
@@ -41,14 +39,17 @@ choose 2 leading concepts
 storyboard one
 identify a plausible technology architecture
 generate a product backlog (a distraction management tool itself)
+Identify and contact 2 individuals or organizations who can potentially keep this alive past Sunday
 
 So we're looking for:
 - an artist in whatever medium to help us make rapid sketches for the storyboards
 - anyone with domain expertise in
--- human factors: ADHD, attention, memory, coaching
+-- human factors: ADHD, attention, memory -- especially people endowed with neurodiversity
+-- teaching, coaching, accommodations for people with these neurodiversity traits
 -- design patterns: gamification, personalization for CogA, notifications, unified messaging
--- technical architecture: federation, IoT
-- "adult in the room" to manage us
+-- technical architecture: federation, IoT, platform developer
+- can join us for some or all
+- except "adult in the room" to manage us, this is a full time job
 
 # Background Information
 
