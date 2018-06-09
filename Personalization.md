@@ -4,7 +4,7 @@
 
 # Background Information
 
-## Questions
+## Questions to consider:
 * What needs to be personalized at the user level?
 * Are there personalization mechanisms that can be generalized to users with similar functional abilities?
 * What is the representation format of the data we wish to store in associatation with these personalizations? JSON format? Additional thoughts: (key value pairs, entire data models to differentiate between types of personalizations, etc.)
