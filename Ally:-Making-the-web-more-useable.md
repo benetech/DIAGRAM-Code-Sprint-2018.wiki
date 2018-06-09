@@ -4,6 +4,8 @@
 
 
 ## Background: 
+Quick demonstration of Ally helping a user enroll in classes with an inaccessible website. [Ally Demo](https://youtu.be/yBzqZMwsQGU).
+
 * **Challenge:** This will be a need-finding and brainstorming session to dive into web navigation inaccessibility: 
 * **Audience:** The focus will be on interactions that are inaccessible to students and the best way to make them accessible for various communities (e.g., blind and visually impaired, cognitive disabilities) 
 * **Prior Work:** This project builds upon an initial proof-of-concept project using a chatbot interface to declutter complex web pages and facilitate course selection. Visit [include.ai](https://include.ai) for a simple demo!
