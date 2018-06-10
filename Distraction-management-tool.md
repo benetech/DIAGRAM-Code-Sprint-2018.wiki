@@ -2,7 +2,7 @@
 
 * Storyboard design, rewarding focus and teaching self-regulation during screen tasks for school (working title "Free Trees")
 * Collected feedback from education professionals
-* Documented state of the art for distraction management
+* Documented state of the art for distraction management -- https://docs.google.com/document/d/12DUgs7zzcE_UylNW1-C1On42usyW-WRFtMySb0OqbuM/edit?usp=sharing
 * Identified next steps for design/development project, iterating to a goal of a mainstream classroom pilot
 
 # GitHub Repo & Slack for Code Sprint
