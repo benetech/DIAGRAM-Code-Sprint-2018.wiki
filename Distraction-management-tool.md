@@ -1,8 +1,15 @@
+# Results of the Code Sprint
+
+* Storyboard design, rewarding focus and teaching self-regulation during screen tasks for school (working title "Free Trees")
+* Collected feedback from education professionals
+* Documented state of the art for distraction management
+* Identified next steps for design/development project, iterating to a goal of a mainstream classroom pilot
+
 # GitHub Repo & Slack for Code Sprint
 * [Link to the GitHub Repo](https://github.com/diagram-codesprint/2018-distraction-mgt-tool) 
 * [Link to Slack Channel](https://join.slack.com/t/diagram2018codesprint/shared_invite/enQtMzc1NDkyNzcxNDczLThkZjIyZWMyMWRlYjI5MTlkNTc5MDllYjMwYTFiYzBhMjQ5NjRhY2MyYjdkZWI2NjRiZmY2NTM2ZTgyOWNlYzU)
 
-# Proposal (talking points)
+# Proposal (talking points) before the Code Sprint
 
 Who is distracted?
 
