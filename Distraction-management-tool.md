@@ -5,6 +5,17 @@
 * Supporting documentation -- https://docs.google.com/document/d/12DUgs7zzcE_UylNW1-C1On42usyW-WRFtMySb0OqbuM/edit?usp=sharing
 * Identified next steps for design/development project, iterating to a goal of a mainstream classroom pilot
 
+# Contact Info
+
+* Travis Snyder, San Francisco Unified School District -- project lead
+* Mitchell Evan, Level Access -- project moderator -- mtchllvn@gmail.com
+* Michaela De Sapio-Yazar, Leonardo Davinci Schools
+* Sharmila Roy, UCSC Silicon Valley Extension
+* JaeLin -- storyboard artist
+
+Thank you to Sue-Ann Ma, Benetech for helping create the accessible version of the storyboard
+
+
 # GitHub Repo & Slack for Code Sprint
 * [Link to the GitHub Repo](https://github.com/diagram-codesprint/2018-distraction-mgt-tool) 
 * [Link to Slack Channel](https://join.slack.com/t/diagram2018codesprint/shared_invite/enQtMzc1NDkyNzcxNDczLThkZjIyZWMyMWRlYjI5MTlkNTc5MDllYjMwYTFiYzBhMjQ5NjRhY2MyYjdkZWI2NjRiZmY2NTM2ZTgyOWNlYzU)
