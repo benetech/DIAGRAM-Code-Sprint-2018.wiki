@@ -1,6 +1,7 @@
 # Results of the Code Sprint
 
-* Storyboard design, rewarding focus and teaching self-regulation during screen tasks for school (working title "Free Trees") -- https://drive.google.com/open?id=1FYle0S3-Z-Ek1Rmwm1zmxG5IkPKXBFGf
+* Concept design storyboard (working title "Free Trees") -- https://drive.google.com/open?id=1FYle0S3-Z-Ek1Rmwm1zmxG5IkPKXBFGf
+** Purpose: Reward focus and teach self-regulation during computer-based school work
 * Collected feedback from education professionals
 * Supporting documentation -- https://docs.google.com/document/d/12DUgs7zzcE_UylNW1-C1On42usyW-WRFtMySb0OqbuM/edit?usp=sharing
 * Identified next steps for design/development project, iterating to a goal of a mainstream classroom pilot
