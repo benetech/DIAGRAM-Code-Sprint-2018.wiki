@@ -18,6 +18,10 @@ tl;dr: A browser plug-in and web solution gives students rewards for focused sch
 
 Thank you to Sue-Ann Ma, Benetech for helping create the accessible PowerPoint version of the storyboard
 
+# Short Link to This Page
+
+http://rebrand.ly/freetrees
+
 # GitHub Repo & Slack for Code Sprint
 * [Link to the GitHub Repo](https://github.com/diagram-codesprint/2018-distraction-mgt-tool) 
 * [Link to Slack Channel](https://join.slack.com/t/diagram2018codesprint/shared_invite/enQtMzc1NDkyNzcxNDczLThkZjIyZWMyMWRlYjI5MTlkNTc5MDllYjMwYTFiYzBhMjQ5NjRhY2MyYjdkZWI2NjRiZmY2NTM2ZTgyOWNlYzU)
