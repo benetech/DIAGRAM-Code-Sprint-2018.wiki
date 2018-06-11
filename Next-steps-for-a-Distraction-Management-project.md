@@ -2,6 +2,14 @@ Return to the Project Page: [[Distraction Management for Classrooms]]
 
 ***
 
+## Seeking Participants for Next Phase ##
+
+* Find a design/development team
+* Find project partners (Benetech, education community, etc.)
+* Iterate design and development
+* Present to principals and teachers via professional development days
+* Pilot in mainstream classrooms
+
 ## Ideas for Future Consideration ##
 
 Demonstrate it with a STEM assignment.
