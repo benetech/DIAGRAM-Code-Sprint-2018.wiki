@@ -1,6 +1,6 @@
 # Results of the Code Sprint June 9-10, 2018
 * [Concept design storyboard (working title "Free Trees")](https://drive.google.com/open?id=1FYle0S3-Z-Ek1Rmwm1zmxG5IkPKXBFGf)
-  * Purpose: Give rewards for focused activity and teach self-regulation during computer-based school work
+  * Purpose: Give rewards for focused activity and teach self-regulation during computer-based schoolwork
 * Collected feedback from education professionals
 * [Supporting documentation](https://docs.google.com/document/d/12DUgs7zzcE_UylNW1-C1On42usyW-WRFtMySb0OqbuM/edit?usp=sharing)
 * [[Next steps for a Distraction Management project]], iterating to a goal of a mainstream classroom pilot
