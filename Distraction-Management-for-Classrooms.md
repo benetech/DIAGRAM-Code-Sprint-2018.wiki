@@ -7,23 +7,22 @@ tl;dr: A browser plug-in and web solution gives students rewards for focused sch
 * Collected feedback from education professionals
 * [[Next steps for a Distraction Management project]]
 
-# Contact Info
+# The CodeSprint Project Team
 
-* Travis Snyder, San Francisco Unified School District -- project lead
 * Andrew Ringler, MIT
 * Jingyi Li, Stanford PhD program for Human-Computer Interaction (HCM) -- storyboard artist
 * Michaela De Sapio-Yazar, Leonardo Davinci Schools
 * Mitchell Evan, Level Access -- mtchllvn@gmail.com
 * Sharmila Roy, UCSC Silicon Valley Extension
+* Travis Snyder, San Francisco Unified School District -- project lead
 
-Thank you to Sue-Ann Ma, Benetech for helping create the accessible version of the storyboard
-
+Thank you to Sue-Ann Ma, Benetech for helping create the accessible PowerPoint version of the storyboard
 
 # GitHub Repo & Slack for Code Sprint
 * [Link to the GitHub Repo](https://github.com/diagram-codesprint/2018-distraction-mgt-tool) 
 * [Link to Slack Channel](https://join.slack.com/t/diagram2018codesprint/shared_invite/enQtMzc1NDkyNzcxNDczLThkZjIyZWMyMWRlYjI5MTlkNTc5MDllYjMwYTFiYzBhMjQ5NjRhY2MyYjdkZWI2NjRiZmY2NTM2ZTgyOWNlYzU)
 
-# Proposal (talking points) before the Code Sprint
+# Original Proposal (talking points) before the Code Sprint
 
 Who is distracted?
 
@@ -68,12 +67,7 @@ So we're looking for:
 -- human factors: ADHD, attention, memory -- especially people endowed with neurodiversity
 -- teaching, coaching, accommodations for people with these neurodiversity traits
 -- design patterns: gamification, personalization for CogA, notifications, unified messaging
--- technical architecture: federation, IoT, platform developer
 - can join us for some or all
 - except "adult in the room" to manage us, this is a full time job
 
-# Background Information
-
-# Project Team: 
-* Travis Snyder (Lead)
-* Mitchell Evan
+The initiators of this project were Travis Snyder (Lead) and Mitchell Evan.
