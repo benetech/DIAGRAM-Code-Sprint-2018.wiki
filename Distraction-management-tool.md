@@ -8,9 +8,10 @@
 # Contact Info
 
 * Travis Snyder, San Francisco Unified School District -- project lead
-* Mitchell Evan, Level Access -- mtchllvn@gmail.com
+* Andrew Ringler, MIT
 * Jingyi Li, Stanford PhD program for Human-Computer Interaction (HCM) -- storyboard artist
 * Michaela De Sapio-Yazar, Leonardo Davinci Schools
+* Mitchell Evan, Level Access -- mtchllvn@gmail.com
 * Sharmila Roy, UCSC Silicon Valley Extension
 
 Thank you to Sue-Ann Ma, Benetech for helping create the accessible version of the storyboard
