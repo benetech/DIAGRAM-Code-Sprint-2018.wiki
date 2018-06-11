@@ -1,4 +1,4 @@
-Return to Parent Page: [[Distraction Management for Classrooms]]
+Return to the Project Page: [[Distraction Management for Classrooms]]
 
 ***
 
