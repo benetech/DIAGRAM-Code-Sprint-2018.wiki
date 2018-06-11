@@ -3,7 +3,7 @@
   * Purpose: Give rewards for focused activity and teach self-regulation during computer-based school work
 * Collected feedback from education professionals
 * [Supporting documentation](https://docs.google.com/document/d/12DUgs7zzcE_UylNW1-C1On42usyW-WRFtMySb0OqbuM/edit?usp=sharing)
-* Identified next steps for design/development project, iterating to a goal of a mainstream classroom pilot
+* [[Next steps for a Distraction Management project]], iterating to a goal of a mainstream classroom pilot
 
 # Contact Info
 
