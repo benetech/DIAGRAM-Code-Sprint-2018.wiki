@@ -1,4 +1,4 @@
-# Results of the Code Sprint
+# Results of the Code Sprint June 9-10, 2018
 * [Concept design storyboard (working title "Free Trees")](https://drive.google.com/open?id=1FYle0S3-Z-Ek1Rmwm1zmxG5IkPKXBFGf)
   * Purpose: Give rewards for focused activity and teach self-regulation during computer-based school work
 * Collected feedback from education professionals
