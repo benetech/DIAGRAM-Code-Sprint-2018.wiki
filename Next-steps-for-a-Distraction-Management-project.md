@@ -25,9 +25,7 @@ Extend to homework with parents as administrator and monitor.
 
 Design the experience for students with sensory or motor disabilities.
 
-Elevator pitch
-
-Continue literature/industry research
+Expand the literature/industry research
 
 Add another skin (or 2, 3, etc.) to the same gameplay - personality, age appropriate.
 
