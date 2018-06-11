@@ -10,6 +10,13 @@ Return to the Project Page: [[Distraction Management for Classrooms]]
 * Present to principals and teachers via professional development days
 * Pilot in mainstream classrooms
 
+## Feedback from Expert Educator Reviews on June 10, 2018 ##
+
+* Consider opening to other games/rewards 
+* Need more categories of sites: unsafe/blocked, allowed, rewarded
+* Potential to expand to homework, parent moderated
+* "I want this myself" – potential for a wider age range
+
 ## Ideas for Future Consideration ##
 
 Demonstrate it with a STEM assignment.
