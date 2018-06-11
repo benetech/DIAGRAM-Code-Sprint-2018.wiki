@@ -18,7 +18,7 @@ tl;dr: A browser plug-in and web solution gives students rewards for focused sch
 
 Thank you to Sue-Ann Ma, Benetech for helping create the accessible PowerPoint version of the storyboard
 
-# Short Link to This Page
+# Tiny Link to This Page
 
 http://rebrand.ly/freetrees
 
