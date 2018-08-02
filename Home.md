@@ -18,7 +18,6 @@
 * [[Annotations]]
 * [[Automated descriptions for charts/graphs]]
 * [[Code Block navigation in Atom/Nuclide]]
-* [[Distraction Management Tool]]
 * [[Interactives/Simulations]]
 * [[Math Decision Tree]]
 * [[Math Detective]] 
